@@ -24,7 +24,12 @@
     "de.maxhenkel.voicechat.gui.onboarding.SkipOnboardingScreen": true,
     "de.maxhenkel.voicechat.gui.VoiceChatScreen": true,
     "de.maxhenkel.voicechat.gui.group.JoinGroupScreen": true,
-    "de.maxhenkel.voicechat.gui.VoiceChatSettingsScreen": true
+    "de.maxhenkel.voicechat.gui.VoiceChatSettingsScreen": true,
+    "net.neoforged.neoforge.client.gui.ConfigurationScreen$ConfigurationSectionScreen": true,
+    "net.createmod.catnip.config.ui.BaseConfigScreen": true,
+    "net.createmod.catnip.config.ui.SubMenuConfigScreen": true,
+    "net.createmod.catnip.gui.ConfirmationScreen": true,
+    "me.juancarloscp52.spyglass_improvements.client.SpyglassConfigurationScreen": true
   },
   "hideBackground": {
     "dev.emi.emi.screen.RecipeScreen": true,

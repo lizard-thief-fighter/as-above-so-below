@@ -147,7 +147,7 @@
 		arrows = 5
 
 	[mobs.pillager_rework]
-		#fetch backup, swap to swords up close, split into melee/ranged squads
+		#fetch backup, swap to swords up close or out of arrows, split into melee/ranged squads
 		enabled = true
 		#copper knife, or copper sword w/o farmer's delight
 		# Default: 4.0
@@ -157,6 +157,10 @@
 		flee_when_alone = true
 		#only while fleeing, after 2 sec
 		despawn_when_unseen = true
+		#then melee at any range until the target is gone
+		# Default: 8
+		# Range: 1 ~ 1000
+		arrows = 8
 
 	[mobs.spider_rework]
 		##lizardcore:spider_rework shoot slowing webs
