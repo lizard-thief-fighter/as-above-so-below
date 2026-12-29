@@ -1,0 +1,34 @@
+filename = 'SSRD-2.1.2-1.21.1.jar'
+name = 'Separate Sable Render Distance (Create Aeronautics Addon)'
+side = 'both'
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-lock-update = false
+x-prismlauncher-mc-versions = [ '1.21.1' ]
+x-prismlauncher-release-type = 'Release'
+x-prismlauncher-version-number = '2.1.2'
+
+[download]
+hash = 'e42897bedfd43d7c3545aeda1b69da3ebdc11aa33d28415400506c38016b170acaac546f063297a64c3ccf1fe0cd22bc22c9f06fe9fb0de163a6a188611ca252'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/fJ183v3D/versions/4xMI2jhY/SSRD-2.1.2-1.21.1.jar'
+
+[update.modrinth]
+mod-id = 'fJ183v3D'
+version = '4xMI2jhY'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'uCdwusMi'
+type = 'OPTIONAL'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'fxxUqruK'
+type = 'OPTIONAL'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'T9PomCSv'
+type = 'REQUIRED'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'AANobbMI'
+type = 'REQUIRED'

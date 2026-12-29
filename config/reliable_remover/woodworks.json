@@ -1,0 +1,11 @@
+[
+    {
+        "action": "remove",
+        "items": [
+        ],
+        "patterns": [
+            "woodworks:trapped_.*",
+            "everycomp:abnww/.*/trapped_.*"
+        ]
+    }
+]

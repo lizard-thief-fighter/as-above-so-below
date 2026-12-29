@@ -1,0 +1,44 @@
+#Drop chance of each piece of garrison skeleton gear.
+# Default: 0.03
+# Range: 0.0 ~ 1.0
+garrisonGearDropChance = 0.03
+
+#Keeps trial chambers populated even when nearby caves fill the monster cap.
+[population]
+	enabled = true
+	#Ticks between checks.
+	# Default: 100
+	# Range: 1 ~ 12000
+	checkIntervalTicks = 100
+	#A room is managed while a player is this close to it.
+	# Default: 96
+	# Range: 16 ~ 128
+	activationRange = 96
+	#Never spawn closer than this to any player.
+	# Default: 24
+	# Range: 0 ~ 96
+	minPlayerDistance = 24
+	# Default: 1
+	# Range: 0 ~ 16
+	mobsPerNormalRoom = 1
+	# Default: 3
+	# Range: 0 ~ 32
+	mobsPerLargeRoom = 3
+	#Cap on garrison mobs in all managed rooms together.
+	# Default: 24
+	# Range: 0 ~ 256
+	maxMobs = 24
+	# Default: 4
+	# Range: 1 ~ 64
+	maxSpawnsPerCheck = 4
+	#A cleared room refills over a time between these two.
+	# Default: 300
+	# Range: 0 ~ 7200
+	refillMinSeconds = 300
+	# Default: 600
+	# Range: 0 ~ 7200
+	refillMaxSeconds = 600
+	#Brightest spot the manager spawns in.
+	# Default: 7
+	# Range: 0 ~ 15
+	maxLight = 7

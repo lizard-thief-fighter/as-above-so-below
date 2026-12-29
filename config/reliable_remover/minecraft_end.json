@@ -1,0 +1,13 @@
+[
+    {
+        "action": "remove",
+        "items": [
+            "minecraft:elytra",
+            "minecraft:ender_eye",
+            "minecraft:shulker_shell"
+        ],
+        "patterns": [
+            "minecraft:(.*_)?shulker_box"
+        ]
+    }
+]

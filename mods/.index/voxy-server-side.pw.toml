@@ -1,0 +1,19 @@
+filename = 'voxy-server-side-neoforge.jar'
+name = 'Voxy Server Side'
+side = 'both'
+x-prismlauncher-dependencies = []
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-lock-update = false
+x-prismlauncher-mc-versions = [ '1.21.1' ]
+x-prismlauncher-release-type = 'Release'
+x-prismlauncher-version-number = '0.25.0'
+
+[download]
+hash = 'd3c6809bdb381a8fb76a81a9e97f64683f6ceff656f9843cad7b5bc094797c049b3f32b6491f938c8cd72dc431c057b24213da6c325442d65ad75e8ff44bc7dc'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/84zcagOb/versions/5TilXtU2/voxy-server-side-neoforge.jar'
+
+[update.modrinth]
+mod-id = '84zcagOb'
+version = '5TilXtU2'

@@ -1,0 +1,26 @@
+filename = 'nomansland-1.6.5.jar'
+name = "No Man's Land"
+side = ''
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-lock-update = false
+x-prismlauncher-mc-versions = [ '1.21.1' ]
+x-prismlauncher-release-type = 'Release'
+x-prismlauncher-version-number = '1.6.5'
+
+[download]
+hash = '24966d3bba9707d68f577dc890046990609076ffad1a0f6616cd1edad3cbca024fb8852a96222080cec2e6e03458d4d2ea4072d789d4d3f9f11c463d44f02488'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/kjZCvAn6/versions/qwkcwlmF/nomansland-1.6.5.jar'
+
+[update.modrinth]
+mod-id = 'kjZCvAn6'
+version = 'qwkcwlmF'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'cU1kDASI'
+type = 'EMBEDDED'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'iGEl6Crx'
+type = 'REQUIRED'

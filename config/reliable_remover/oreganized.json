@@ -1,0 +1,16 @@
+[
+    {
+        "action": "remove",
+        "items": [],
+        "patterns": [
+            "oreganized:molten_lead.*"
+        ]
+    },
+    {
+        "action": "remove_potion",
+        "items": [
+            "oreganized:stunning",
+            "oreganized:long_stunning"
+        ]
+    }
+]

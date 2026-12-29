@@ -1,0 +1,19 @@
+filename = 'spear-backport-neoforge-1.8.3-1.21.1.jar'
+name = 'Backported Spears'
+side = ''
+x-prismlauncher-dependencies = []
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-lock-update = false
+x-prismlauncher-mc-versions = [ '1.21.1' ]
+x-prismlauncher-release-type = 'Release'
+x-prismlauncher-version-number = '1.8.3'
+
+[download]
+hash = 'fc4a9d0f9e23d4563cf72934ee447172c7ee1e0ca847914834fec49068175561db2fca6260f85a704895bcc5df22452c35fed91f69b59ce51ba440012c3bb3fc'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/rVUtrHuM/versions/ngOOl34o/spear-backport-neoforge-1.8.3-1.21.1.jar'
+
+[update.modrinth]
+mod-id = 'rVUtrHuM'
+version = 'ngOOl34o'

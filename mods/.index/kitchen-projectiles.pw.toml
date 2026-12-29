@@ -1,0 +1,26 @@
+filename = 'kitchenprojectiles-1.0.17+mc1.21.1+neoforge.jar'
+name = 'Kitchen Projectiles'
+side = 'both'
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-lock-update = false
+x-prismlauncher-mc-versions = [ '1.21', '1.21.1' ]
+x-prismlauncher-release-type = 'Release'
+x-prismlauncher-version-number = '1.0.17+mc1.21.1+neoforge'
+
+[download]
+hash = '5bf964b0f43d701b9ccc197362d1ba514555792e3594a824d5343fc073686cf0735e1d945e6bbd5ff6590de2976c92e3af9a40a06a7a264c6e3f44e5b41bcf36'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/BYmvNgRP/versions/5eLKuSKp/kitchenprojectiles-1.0.17%2Bmc1.21.1%2Bneoforge.jar'
+
+[update.modrinth]
+mod-id = 'BYmvNgRP'
+version = '5eLKuSKp'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'R2OftAxM'
+type = 'REQUIRED'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'Aqlf1Shp'
+type = 'REQUIRED'

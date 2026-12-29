@@ -1,0 +1,344 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "mr_abyssaline_nether"
+    }
+  ],
+  "type": "minecraft:random_patch",
+  "config": {
+    "feature": {
+      "feature": {
+        "type": "minecraft:disk",
+        "config": {
+          "half_height": 3,
+          "radius": {
+            "type": "minecraft:uniform",
+            "max_inclusive": 4,
+            "min_inclusive": 2
+          },
+          "state_provider": {
+            "fallback": {
+              "type": "minecraft:weighted_state_provider",
+              "entries": [
+                {
+                  "data": {
+                    "Name": "minecraft:lava"
+                  },
+                  "weight": 60
+                },
+                {
+                  "data": {
+                    "Name": "minecraft:magma_block"
+                  },
+                  "weight": 40
+                }
+              ]
+            },
+            "rules": [
+              {
+                "if_true": {
+                  "type": "minecraft:matching_blocks",
+                  "blocks": [
+                    "minecraft:netherrack",
+                    "minecraft:warped_nylium",
+                    "minecraft:crimson_nylium",
+                    "minecraft:blackstone",
+                    "minecraft:basalt",
+                    "minecraft:smooth_basalt",
+                    "minecraft:magma_block",
+                    "minecraft:warped_stem",
+                    "minecraft:stripped_warped_stem",
+                    "minecraft:warped_wart_block",
+                    "minecraft:nether_wart_block",
+                    "minecraft:crimson_stem",
+                    "minecraft:stripped_crimson_stem"
+                  ],
+                  "offset": [
+                    0,
+                    1,
+                    0
+                  ]
+                },
+                "then": {
+                  "type": "minecraft:simple_state_provider",
+                  "state": {
+                    "Name": "minecraft:netherrack"
+                  }
+                }
+              },
+              {
+                "if_true": {
+                  "type": "minecraft:matching_blocks",
+                  "blocks": [
+                    "minecraft:air",
+                    "minecraft:warped_roots",
+                    "minecraft:weeping_vines",
+                    "minecraft:nether_sprouts",
+                    "minecraft:warped_fungus",
+                    "minecraft:crimson_roots",
+                    "minecraft:crimson_fungus",
+                    "minecraft:twisting_vines_plant"
+                  ],
+                  "offset": [
+                    0,
+                    -1,
+                    0
+                  ]
+                },
+                "then": {
+                  "type": "minecraft:simple_state_provider",
+                  "state": {
+                    "Name": "minecraft:magma_block"
+                  }
+                }
+              },
+              {
+                "if_true": {
+                  "type": "minecraft:matching_blocks",
+                  "blocks": [
+                    "minecraft:air",
+                    "minecraft:warped_roots",
+                    "minecraft:nether_sprouts",
+                    "minecraft:warped_fungus",
+                    "minecraft:crimson_roots",
+                    "minecraft:crimson_fungus",
+                    "minecraft:twisting_vines_plant"
+                  ],
+                  "offset": [
+                    1,
+                    -1,
+                    0
+                  ]
+                },
+                "then": {
+                  "type": "minecraft:simple_state_provider",
+                  "state": {
+                    "Name": "minecraft:crimson_nylium"
+                  }
+                }
+              },
+              {
+                "if_true": {
+                  "type": "minecraft:matching_blocks",
+                  "blocks": [
+                    "minecraft:air",
+                    "minecraft:warped_roots",
+                    "minecraft:nether_sprouts",
+                    "minecraft:warped_fungus",
+                    "minecraft:crimson_roots",
+                    "minecraft:crimson_fungus",
+                    "minecraft:twisting_vines_plant"
+                  ],
+                  "offset": [
+                    0,
+                    -1,
+                    1
+                  ]
+                },
+                "then": {
+                  "type": "minecraft:simple_state_provider",
+                  "state": {
+                    "Name": "minecraft:crimson_nylium"
+                  }
+                }
+              },
+              {
+                "if_true": {
+                  "type": "minecraft:matching_blocks",
+                  "blocks": [
+                    "minecraft:air",
+                    "minecraft:warped_roots",
+                    "minecraft:nether_sprouts",
+                    "minecraft:warped_fungus",
+                    "minecraft:crimson_roots",
+                    "minecraft:crimson_fungus",
+                    "minecraft:twisting_vines_plant"
+                  ],
+                  "offset": [
+                    -1,
+                    -1,
+                    0
+                  ]
+                },
+                "then": {
+                  "type": "minecraft:simple_state_provider",
+                  "state": {
+                    "Name": "minecraft:crimson_nylium"
+                  }
+                }
+              },
+              {
+                "if_true": {
+                  "type": "minecraft:matching_blocks",
+                  "blocks": [
+                    "minecraft:air",
+                    "minecraft:warped_roots",
+                    "minecraft:nether_sprouts",
+                    "minecraft:warped_fungus",
+                    "minecraft:crimson_roots",
+                    "minecraft:crimson_fungus",
+                    "minecraft:twisting_vines_plant"
+                  ],
+                  "offset": [
+                    0,
+                    -1,
+                    -1
+                  ]
+                },
+                "then": {
+                  "type": "minecraft:simple_state_provider",
+                  "state": {
+                    "Name": "minecraft:crimson_nylium"
+                  }
+                }
+              },
+              {
+                "if_true": {
+                  "type": "minecraft:matching_blocks",
+                  "blocks": [
+                    "minecraft:air",
+                    "minecraft:warped_roots",
+                    "minecraft:nether_sprouts",
+                    "minecraft:warped_fungus",
+                    "minecraft:crimson_roots",
+                    "minecraft:crimson_fungus",
+                    "minecraft:twisting_vines_plant"
+                  ],
+                  "offset": [
+                    1,
+                    0,
+                    0
+                  ]
+                },
+                "then": {
+                  "type": "minecraft:simple_state_provider",
+                  "state": {
+                    "Name": "minecraft:magma_block"
+                  }
+                }
+              },
+              {
+                "if_true": {
+                  "type": "minecraft:matching_blocks",
+                  "blocks": [
+                    "minecraft:air",
+                    "minecraft:warped_roots",
+                    "minecraft:nether_sprouts",
+                    "minecraft:warped_fungus",
+                    "minecraft:crimson_roots",
+                    "minecraft:crimson_fungus",
+                    "minecraft:twisting_vines_plant"
+                  ],
+                  "offset": [
+                    0,
+                    0,
+                    1
+                  ]
+                },
+                "then": {
+                  "type": "minecraft:simple_state_provider",
+                  "state": {
+                    "Name": "minecraft:magma_block"
+                  }
+                }
+              },
+              {
+                "if_true": {
+                  "type": "minecraft:matching_blocks",
+                  "blocks": [
+                    "minecraft:air",
+                    "minecraft:warped_roots",
+                    "minecraft:nether_sprouts",
+                    "minecraft:warped_fungus",
+                    "minecraft:crimson_roots",
+                    "minecraft:crimson_fungus",
+                    "minecraft:twisting_vines_plant"
+                  ],
+                  "offset": [
+                    -1,
+                    0,
+                    0
+                  ]
+                },
+                "then": {
+                  "type": "minecraft:simple_state_provider",
+                  "state": {
+                    "Name": "minecraft:magma_block"
+                  }
+                }
+              },
+              {
+                "if_true": {
+                  "type": "minecraft:matching_blocks",
+                  "blocks": [
+                    "minecraft:air",
+                    "minecraft:warped_roots",
+                    "minecraft:nether_sprouts",
+                    "minecraft:warped_fungus",
+                    "minecraft:crimson_roots",
+                    "minecraft:crimson_fungus",
+                    "minecraft:twisting_vines_plant"
+                  ],
+                  "offset": [
+                    0,
+                    0,
+                    -1
+                  ]
+                },
+                "then": {
+                  "type": "minecraft:simple_state_provider",
+                  "state": {
+                    "Name": "minecraft:magma_block"
+                  }
+                }
+              }
+            ]
+          },
+          "target": {
+            "type": "minecraft:matching_blocks",
+            "blocks": [
+              "minecraft:warped_nylium",
+              "minecraft:crimson_nylium",
+              "minecraft:basalt",
+              "minecraft:smooth_basalt",
+              "minecraft:blackstone",
+              "minecraft:lava",
+              "minecraft:netherrack"
+            ]
+          }
+        }
+      },
+      "placement": [
+        {
+          "type": "minecraft:environment_scan",
+          "allowed_search_condition": {
+            "type": "minecraft:matching_blocks",
+            "blocks": "minecraft:air"
+          },
+          "direction_of_search": "down",
+          "max_steps": 12,
+          "target_condition": {
+            "type": "minecraft:matching_blocks",
+            "blocks": [
+              "minecraft:warped_nylium",
+              "minecraft:crimson_nylium",
+              "minecraft:basalt",
+              "minecraft:smooth_basalt",
+              "minecraft:blackstone",
+              "minecraft:netherrack"
+            ],
+            "offset": [
+              0,
+              0,
+              0
+            ]
+          }
+        }
+      ]
+    },
+    "tries": 20,
+    "xz_spread": 12,
+    "y_spread": 10
+  }
+}

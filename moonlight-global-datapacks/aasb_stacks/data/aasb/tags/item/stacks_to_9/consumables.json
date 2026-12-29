@@ -1,0 +1,55 @@
+{
+  "values": [
+    "minecraft:enchanted_golden_apple",
+    "minecraft:golden_apple",
+    "minecraft:honey_bottle",
+    "minecraft:lingering_potion",
+    "minecraft:ominous_bottle",
+    "minecraft:potion",
+    "minecraft:splash_potion",
+    {
+      "id": "create:builders_tea",
+      "required": false
+    },
+    {
+      "id": "farmersdelight:apple_cider",
+      "required": false
+    },
+    {
+      "id": "farmersdelight:hot_cocoa",
+      "required": false
+    },
+    {
+      "id": "farmersdelight:melon_juice",
+      "required": false
+    },
+    {
+      "id": "farmersdelight:milk_bottle",
+      "required": false
+    },
+    {
+      "id": "nomansdelight:lavender_tea",
+      "required": false
+    },
+    {
+      "id": "nomansland:antidote_bandage",
+      "required": false
+    },
+    {
+      "id": "nomansland:bandage",
+      "required": false
+    },
+    {
+      "id": "nomansland:medicinal_bandage",
+      "required": false
+    },
+    {
+      "id": "nomansland:pear_juice",
+      "required": false
+    },
+    {
+      "id": "nomansland:warding_bandage",
+      "required": false
+    }
+  ]
+}

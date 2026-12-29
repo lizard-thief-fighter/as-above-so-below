@@ -1,0 +1,58 @@
+		[types.cake.nomansland]
+			fruit_cake = true
+
+		[types.wood_type.nomansland]
+			pine = true
+			maple = true
+			walnut = true
+			willow = true
+
+		[types.wood_type.infernalexp]
+			luminous = true
+
+		[types.lantern.supplementaries]
+			redstone_lantern = true
+
+		[types.lantern.suppsquared]
+			copper_lantern = true
+			brass_lantern = true
+			crimson_lantern = true
+
+		[types.lantern.infernalexp]
+			glowlight_lantern = true
+
+		[types.leaves_type.nomansland]
+			autumnal_oak = true
+			frosted = true
+			pale_cherry = true
+			red_maple = true
+			yellow_birch = true
+			pine = true
+			maple = true
+			walnut = true
+			willow = true
+
+		[entries.wood_type.create]
+			window = true
+			window_pane = true
+
+		[entries.wood_type.farmersdelight]
+			cabinet = true
+
+		[entries.wood_type.nomansland]
+			bookshelf = false
+			trimmed_planks = false
+
+		[entries.wood_type.woodworks]
+			bookshelf = true
+			chiseled_bookshelf = true
+			trapped_closet = true
+			trapped_chest = true
+			boards = true
+			chest = true
+			closet = true
+			ladder = true
+			beehive = true
+
+		[entries.leaves_type.woodworks]
+			leaf_pile = false

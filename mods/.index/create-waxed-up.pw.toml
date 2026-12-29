@@ -1,0 +1,22 @@
+filename = 'create-waxed-up-1.21.1-neoforge-1.0.0.jar'
+name = 'Create: Waxed Up'
+side = 'both'
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-lock-update = false
+x-prismlauncher-mc-versions = [ '1.21.1' ]
+x-prismlauncher-release-type = 'Release'
+x-prismlauncher-version-number = '1.0.0'
+
+[download]
+hash = 'a6b16cb2154cd0888e8be7710846bae7b3578dcbe9969b1f1fe2f601210020c635bafcdb3538f8d7cc497f2a7506d5c7be3f44c9e93c7297c5522adf94134409'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/6a7EdMt1/versions/zrcnvXo1/create-waxed-up-1.21.1-neoforge-1.0.0.jar'
+
+[update.modrinth]
+mod-id = '6a7EdMt1'
+version = 'zrcnvXo1'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'LNytGWDc'
+type = 'OPTIONAL'

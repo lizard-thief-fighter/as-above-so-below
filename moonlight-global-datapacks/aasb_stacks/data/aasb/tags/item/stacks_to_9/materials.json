@@ -1,0 +1,28 @@
+{
+  "values": [
+    {
+      "id": "#c:gems",
+      "required": false
+    },
+    {
+      "id": "#c:ores",
+      "required": false
+    },
+    {
+      "id": "#c:raw_materials",
+      "required": false
+    },
+    "minecraft:blaze_rod",
+    "minecraft:breeze_rod",
+    "minecraft:charcoal",
+    "minecraft:coal",
+    {
+      "id": "infernalexp:glowcoke",
+      "required": false
+    },
+    {
+      "id": "nomansland:resin",
+      "required": false
+    }
+  ]
+}

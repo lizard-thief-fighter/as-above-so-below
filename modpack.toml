@@ -1,0 +1,24 @@
+[pack]
+name = "as above so below"
+slug = "as-above-so-below"
+version = "0.1.0"
+summary = "NeoForge 1.21.1 modpack"
+
+[versions]
+minecraft = "1.21.1"
+neoforge = "21.1.268"
+
+[sync]
+folders = [
+    "config",
+    "moonlight-global-datapacks",
+    "resourcepacks/overrides",
+    "resourcepacks/Create Touch-Ups v1.0",
+    "resourcepacks/Farcr's Better Dirt V1.2",
+    "resourcepacks/Nature X",
+]
+skip = ["*.bak", "*.disabled", "*~", "sodium-fingerprint.json", "resourceful-config-web.json"]
+options = ["version", "resourcePacks", "incompatibleResourcePacks"]
+
+[build]
+bundled_mods = ["equipment_editor", "lizard_core", "vulgate"]

@@ -1,0 +1,38 @@
+filename = 'lever-drugster-1.8.9.jar'
+name = 'Lever drugster'
+side = 'both'
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-lock-update = false
+x-prismlauncher-mc-versions = [ '1.21.1' ]
+x-prismlauncher-release-type = 'Release'
+x-prismlauncher-version-number = '1.8.9'
+
+[download]
+hash = 'c6cd45922d0d558febc4cc08ee3145098564aa13654d9772a2ffc6f7bc1a914559af915c013f7dc401354c333350add1522d427020ca1d605b58470de70c0674'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/GQNtImhh/versions/uLWdxYfr/lever-drugster-1.8.9.jar'
+
+[update.modrinth]
+mod-id = 'GQNtImhh'
+version = 'uLWdxYfr'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'LNytGWDc'
+type = 'OPTIONAL'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'x49wilh8'
+type = 'OPTIONAL'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'KsqvI0hD'
+type = 'OPTIONAL'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'Vg5TIO6d'
+type = 'OPTIONAL'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'fFEIiSDQ'
+type = 'OPTIONAL'

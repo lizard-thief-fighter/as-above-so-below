@@ -1,0 +1,25 @@
+[
+    {
+        "action": "remove_recipe",
+        "id": [
+            "minecraft:shield",
+            "minecraft:wooden_sword",
+            "oreganized:electrum_spear",
+            "minecraft:iron_helmet",
+            "minecraft:iron_chestplate",
+            "minecraft:iron_leggings",
+            "minecraft:iron_boots",
+            "minecraft:golden_pickaxe",
+            "minecraft:golden_axe",
+            "minecraft:golden_hoe",
+            "minecraft:golden_spear",
+            "minecraft:golden_sword",
+            "minecraft:golden_shovel",
+            "farmersdelight:golden_knife",
+            "minecraft:golden_helmet",
+            "minecraft:golden_chestplate",
+            "minecraft:golden_leggings",
+            "minecraft:golden_boots"
+        ]
+    }
+]

@@ -1,0 +1,19 @@
+{
+  "values": [
+    "aasb:deflection",
+    "aasb:wicking",
+    "aasb:reactive",
+    "minecraft:feather_falling",
+    "aasb:constitution",
+    "minecraft:thorns",
+    "minecraft:fire_aspect",
+    "aasb:frostbite",
+    "aasb:infestation",
+    "aasb:rending_gale",
+    "aasb:manifold",
+    "minecraft:punch",
+    "supplementaries:stasis",
+    "aasb:flanking",
+    "aasb:dexterity"
+  ]
+}

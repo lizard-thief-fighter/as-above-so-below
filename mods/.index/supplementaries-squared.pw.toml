@@ -1,0 +1,26 @@
+filename = 'suppsquared-1.21-1.2.19-neoforge.jar'
+name = 'Supplementaries Squared'
+side = ''
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-lock-update = false
+x-prismlauncher-mc-versions = [ '1.21.1' ]
+x-prismlauncher-release-type = 'Release'
+x-prismlauncher-version-number = '1.21-1.2.19'
+
+[download]
+hash = 'd41f9ba37dd601535241dd5c1cf1fbf3be155a6e1546463420bbd335ea1479e38c4c4f501bdb2883cd30217162a61af9cc16ef8ff2a50ba0cba12d09fdb805c0'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/dCCkNFwE/versions/TKRXtN14/suppsquared-1.21-1.2.19-neoforge.jar'
+
+[update.modrinth]
+mod-id = 'dCCkNFwE'
+version = 'TKRXtN14'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'fFEIiSDQ'
+type = 'REQUIRED'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'twkfQtEc'
+type = 'REQUIRED'

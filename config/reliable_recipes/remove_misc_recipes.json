@@ -1,0 +1,32 @@
+[
+    {
+        "action": "remove_recipe",
+        "id": [
+            "create:crafting/materials/andesite_alloy_from_zinc",
+            "create:crafting/materials/andesite_alloy",
+            "create:industrial_iron_block_from_ingots_iron_stonecutting",
+            "create:item_application/andesite_casing_from_log",
+            "create:item_application/brass_casing_from_log",
+            "create:item_application/copper_casing_from_log",
+            "create:weathered_iron_block_from_ingots_iron_stonecutting",
+            "farmersdelight:cake_from_milk_bottle",
+            "farmersdelight:lead_from_straw",
+            "farmersdelight:wheat_dough_from_water",
+            "minecraft:netherite_scrap",
+            "modestmagic:enchanting/curse_of_binding",
+            "modestmagic:infusing/echo_shard",
+            "nomansland:building/sconce_torch",
+            "nomansland:bundle",
+            "supplementaries:soap/dirty_glass_pane",
+            "supplementaries:soap/dirty_glass",
+            "supplementaries:soap/dirty_shard",
+            "supplementaries:soap/tipped_arrow",
+            "nomansland:brown_dye_from_resin",
+            "create:sandpaper_polishing/rose_quartz",
+            "comforts:rope_and_nail",
+            "modestmagic:stardust",
+            "modestmagic:stardust_milling",
+            "create:crafting/materials/rose_quartz"
+        ]
+    }
+]

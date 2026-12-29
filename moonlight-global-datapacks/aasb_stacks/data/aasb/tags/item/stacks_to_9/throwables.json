@@ -1,0 +1,47 @@
+{
+  "values": [
+    {
+      "id": "#farmersdelight:tools/knives",
+      "required": false
+    },
+    "minecraft:egg",
+    "minecraft:ender_eye",
+    "minecraft:ender_pearl",
+    "minecraft:experience_bottle",
+    "minecraft:fire_charge",
+    "minecraft:snowball",
+    "minecraft:wind_charge",
+    {
+      "id": "amendments:dragon_charge",
+      "required": false
+    },
+    {
+      "id": "farmersdelight:rotten_tomato",
+      "required": false
+    },
+    {
+      "id": "nomansland:firebomb",
+      "required": false
+    },
+    {
+      "id": "nomansland:ink_bomb",
+      "required": false
+    },
+    {
+      "id": "nomansland:resin_oil_bottle",
+      "required": false
+    },
+    {
+      "id": "oreganized:shrapnel_bomb",
+      "required": false
+    },
+    {
+      "id": "supplementaries:bomb",
+      "required": false
+    },
+    {
+      "id": "supplementaries:bomb_blue",
+      "required": false
+    }
+  ]
+}

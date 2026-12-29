@@ -1,0 +1,9 @@
+[
+    {
+        "action": "remove_from_tag",
+        "tag": "c:rubbers",
+        "id": [
+            "minecraft:dried_kelp"
+        ]
+    }
+]

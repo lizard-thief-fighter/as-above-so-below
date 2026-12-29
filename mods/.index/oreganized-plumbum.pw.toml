@@ -1,0 +1,21 @@
+filename = 'Oreganized Plumbum 5.7.0+mc1.21.1.jar'
+name = 'Oreganized Plumbum'
+side = ''
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-mc-versions = [ '1.21.1' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = '5.7.0'
+
+[download]
+hash = '5c209e042be9708858b0b7f2cd738f12b2d422c03af204037183661104b067af084d8e8243d98c7fd40ebff527acd9e9fa21fa26930f703cb435f1147ac1b0aa'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/UnvPGmjo/versions/NsLVMlew/Oreganized Plumbum 5.7.0%2Bmc1.21.1.jar'
+
+[update.modrinth]
+mod-id = 'UnvPGmjo'
+version = 'NsLVMlew'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'FP06GTKF'
+type = 'REQUIRED'

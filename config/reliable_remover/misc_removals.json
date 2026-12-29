@@ -1,0 +1,14 @@
+[
+    {
+        "action": "remove",
+        "items": [
+            "farmersdelight:rope",
+            "horseman:copper_horn",
+            "incubation:fried_egg",
+            "modulation:cast_post",
+            "modulation:chain_staff",
+            "modulation:zipline_staff"
+        ],
+        "patterns": []
+    }
+]

@@ -1,0 +1,9 @@
+{
+    "variants": {
+        "": [
+            { "model": "block/poppy0", "weight": 12},
+            { "model": "block/poppy1", "weight": 12},
+	    { "model": "block/poppy2", "weight": 12}
+        ]
+    }
+}

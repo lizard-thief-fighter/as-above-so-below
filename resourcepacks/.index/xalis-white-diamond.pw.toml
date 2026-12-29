@@ -1,0 +1,47 @@
+filename = "xali's White Diamond v1.0.0.zip"
+name = "xali's White Diamond"
+side = 'client'
+x-prismlauncher-dependencies = []
+x-prismlauncher-loaders = []
+x-prismlauncher-lock-update = false
+x-prismlauncher-mc-versions = [
+    '1.13',
+    '1.13.1',
+    '1.13.2',
+    '1.14',
+    '1.14.1',
+    '1.14.2',
+    '1.14.3',
+    '1.14.4',
+    '1.15',
+    '1.15.1',
+    '1.15.2',
+    '1.16',
+    '1.16.1',
+    '1.16.2',
+    '1.16.3',
+    '1.16.4',
+    '1.16.5',
+    '1.17',
+    '1.17.1',
+    '1.18',
+    '1.18.1',
+    '1.18.2',
+    '1.19',
+    '1.19.1',
+    '1.19.2',
+    '1.19.3',
+    '1.19.4'
+]
+x-prismlauncher-release-type = 'Release'
+x-prismlauncher-version-number = '1.0.0'
+
+[download]
+hash = '0b5d883a83f26d6b70b50fa9567d7f04d95d3d3fb0afaa8a95b25d58875ef9adc0b097503606e00027d0d48411c7fefd86085da80fa5a25721d4d9d19dea6498'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/CjKg1bGP/versions/nJpe8LTq/xali%27s White Diamond v1.0.0.zip'
+
+[update.modrinth]
+mod-id = 'CjKg1bGP'
+version = 'nJpe8LTq'

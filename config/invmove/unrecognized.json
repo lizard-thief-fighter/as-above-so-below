@@ -1,0 +1,31 @@
+{
+  "allowMovement": {
+    "dev.emi.emi.screen.RecipeScreen": true,
+    "com.evandev.reliable_advancements.gui.screens.EnhancedAdvancementsScreen": true,
+    "net.mehvahdjukaar.supplementaries.client.screens.VariableSizeContainerScreen": true,
+    "net.minecraft.client.gui.screens.PauseScreen": true,
+    "net.minecraft.client.gui.screens.options.OptionsScreen": true,
+    "net.minecraft.client.gui.screens.options.SoundOptionsScreen": true,
+    "net.caffeinemc.mods.sodium.client.gui.VideoSettingsScreen": true,
+    "net.minecraft.client.gui.screens.packs.PackSelectionScreen": true,
+    "net.minecraft.client.gui.screens.ConfirmScreen": true,
+    "net.neoforged.neoforge.client.gui.ModListScreen": true,
+    "dev.isxander.yacl3.gui.YACLScreen": true,
+    "dev.worldgen.apollib.client.gui.ApollibConfigScreen": true,
+    "net.minecraft.client.gui.screens.options.controls.ControlsScreen": true,
+    "net.minecraft.client.gui.screens.options.controls.KeyBindsScreen": true,
+    "io.github.mortuusars.chalk.client.gui.screens.ChalkBoxScreen": true,
+    "com.teamabnormals.woodworks.client.gui.screens.inventory.SawmillScreen": true,
+    "mod.icanttellyou.picturemode.client.gui.PictureModeScreen": true,
+    "com.simibubi.create.foundation.blockEntity.behaviour.ValueSettingsScreen": true,
+    "io.github.mortuusars.exposure.client.gui.screen.PhotographScreen": true
+  },
+  "hideBackground": {
+    "dev.emi.emi.screen.RecipeScreen": true,
+    "com.evandev.reliable_advancements.gui.screens.EnhancedAdvancementsScreen": true,
+    "net.mehvahdjukaar.supplementaries.client.screens.VariableSizeContainerScreen": true,
+    "io.github.mortuusars.chalk.client.gui.screens.ChalkBoxScreen": true,
+    "com.teamabnormals.woodworks.client.gui.screens.inventory.SawmillScreen": true,
+    "io.github.mortuusars.exposure.client.gui.screen.PhotographScreen": true
+  }
+}

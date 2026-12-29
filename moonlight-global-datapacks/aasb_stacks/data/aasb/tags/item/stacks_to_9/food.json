@@ -1,0 +1,466 @@
+{
+  "values": [
+    "minecraft:baked_potato",
+    "minecraft:beetroot_soup",
+    "minecraft:bread",
+    "minecraft:cake",
+    "minecraft:chorus_fruit",
+    "minecraft:cooked_beef",
+    "minecraft:cooked_chicken",
+    "minecraft:cooked_cod",
+    "minecraft:cooked_mutton",
+    "minecraft:cooked_porkchop",
+    "minecraft:cooked_rabbit",
+    "minecraft:cooked_salmon",
+    "minecraft:cookie",
+    "minecraft:golden_carrot",
+    "minecraft:mushroom_stew",
+    "minecraft:pumpkin_pie",
+    "minecraft:rabbit_stew",
+    "minecraft:suspicious_stew",
+    {
+      "id": "create:bar_of_chocolate",
+      "required": false
+    },
+    {
+      "id": "create:chocolate_glazed_berries",
+      "required": false
+    },
+    {
+      "id": "create:sweet_roll",
+      "required": false
+    },
+    {
+      "id": "farmersdelight:apple_pie",
+      "required": false
+    },
+    {
+      "id": "farmersdelight:apple_pie_slice",
+      "required": false
+    },
+    {
+      "id": "farmersdelight:bacon_and_eggs",
+      "required": false
+    },
+    {
+      "id": "farmersdelight:bacon_sandwich",
+      "required": false
+    },
+    {
+      "id": "farmersdelight:baked_cod_stew",
+      "required": false
+    },
+    {
+      "id": "farmersdelight:barbecue_stick",
+      "required": false
+    },
+    {
+      "id": "farmersdelight:beef_patty",
+      "required": false
+    },
+    {
+      "id": "farmersdelight:beef_stew",
+      "required": false
+    },
+    {
+      "id": "farmersdelight:bone_broth",
+      "required": false
+    },
+    {
+      "id": "farmersdelight:cabbage_rolls",
+      "required": false
+    },
+    {
+      "id": "farmersdelight:cake_slice",
+      "required": false
+    },
+    {
+      "id": "farmersdelight:chicken_sandwich",
+      "required": false
+    },
+    {
+      "id": "farmersdelight:chicken_soup",
+      "required": false
+    },
+    {
+      "id": "farmersdelight:chocolate_pie",
+      "required": false
+    },
+    {
+      "id": "farmersdelight:chocolate_pie_slice",
+      "required": false
+    },
+    {
+      "id": "farmersdelight:cod_roll",
+      "required": false
+    },
+    {
+      "id": "farmersdelight:cooked_bacon",
+      "required": false
+    },
+    {
+      "id": "farmersdelight:cooked_chicken_cuts",
+      "required": false
+    },
+    {
+      "id": "farmersdelight:cooked_cod_slice",
+      "required": false
+    },
+    {
+      "id": "farmersdelight:cooked_mutton_chops",
+      "required": false
+    },
+    {
+      "id": "farmersdelight:cooked_salmon_slice",
+      "required": false
+    },
+    {
+      "id": "farmersdelight:dog_food",
+      "required": false
+    },
+    {
+      "id": "farmersdelight:dumplings",
+      "required": false
+    },
+    {
+      "id": "farmersdelight:egg_sandwich",
+      "required": false
+    },
+    {
+      "id": "farmersdelight:fish_stew",
+      "required": false
+    },
+    {
+      "id": "farmersdelight:fried_egg",
+      "required": false
+    },
+    {
+      "id": "farmersdelight:fried_rice",
+      "required": false
+    },
+    {
+      "id": "farmersdelight:fruit_salad",
+      "required": false
+    },
+    {
+      "id": "farmersdelight:gleaming_salad",
+      "required": false
+    },
+    {
+      "id": "farmersdelight:glow_berry_custard",
+      "required": false
+    },
+    {
+      "id": "farmersdelight:grilled_salmon",
+      "required": false
+    },
+    {
+      "id": "farmersdelight:hamburger",
+      "required": false
+    },
+    {
+      "id": "farmersdelight:honey_cookie",
+      "required": false
+    },
+    {
+      "id": "farmersdelight:honey_glazed_ham",
+      "required": false
+    },
+    {
+      "id": "farmersdelight:kelp_roll",
+      "required": false
+    },
+    {
+      "id": "farmersdelight:kelp_roll_slice",
+      "required": false
+    },
+    {
+      "id": "farmersdelight:melon_popsicle",
+      "required": false
+    },
+    {
+      "id": "farmersdelight:mixed_salad",
+      "required": false
+    },
+    {
+      "id": "farmersdelight:mushroom_rice",
+      "required": false
+    },
+    {
+      "id": "farmersdelight:mutton_wrap",
+      "required": false
+    },
+    {
+      "id": "farmersdelight:nether_salad",
+      "required": false
+    },
+    {
+      "id": "farmersdelight:noodle_soup",
+      "required": false
+    },
+    {
+      "id": "farmersdelight:onion_soup",
+      "required": false
+    },
+    {
+      "id": "farmersdelight:pasta_with_meatballs",
+      "required": false
+    },
+    {
+      "id": "farmersdelight:pasta_with_mutton_chop",
+      "required": false
+    },
+    {
+      "id": "farmersdelight:pumpkin_pie_slice",
+      "required": false
+    },
+    {
+      "id": "farmersdelight:pumpkin_soup",
+      "required": false
+    },
+    {
+      "id": "farmersdelight:ratatouille",
+      "required": false
+    },
+    {
+      "id": "farmersdelight:roast_chicken",
+      "required": false
+    },
+    {
+      "id": "farmersdelight:roasted_mutton_chops",
+      "required": false
+    },
+    {
+      "id": "farmersdelight:salmon_roll",
+      "required": false
+    },
+    {
+      "id": "farmersdelight:shepherds_pie",
+      "required": false
+    },
+    {
+      "id": "farmersdelight:smoked_ham",
+      "required": false
+    },
+    {
+      "id": "farmersdelight:squid_ink_pasta",
+      "required": false
+    },
+    {
+      "id": "farmersdelight:steak_and_potatoes",
+      "required": false
+    },
+    {
+      "id": "farmersdelight:stuffed_potato",
+      "required": false
+    },
+    {
+      "id": "farmersdelight:stuffed_pumpkin",
+      "required": false
+    },
+    {
+      "id": "farmersdelight:sweet_berry_cheesecake",
+      "required": false
+    },
+    {
+      "id": "farmersdelight:sweet_berry_cheesecake_slice",
+      "required": false
+    },
+    {
+      "id": "farmersdelight:sweet_berry_cookie",
+      "required": false
+    },
+    {
+      "id": "farmersdelight:vegetable_noodles",
+      "required": false
+    },
+    {
+      "id": "farmersdelight:vegetable_soup",
+      "required": false
+    },
+    {
+      "id": "incubation:fried_egg",
+      "required": false
+    },
+    {
+      "id": "incubation:scrambled_eggs",
+      "required": false
+    },
+    {
+      "id": "infernalexp:blindsight_tongue_stew",
+      "required": false
+    },
+    {
+      "id": "nomansdelight:billhook_bass_roll",
+      "required": false
+    },
+    {
+      "id": "nomansdelight:billhook_bass_with_eggs",
+      "required": false
+    },
+    {
+      "id": "nomansdelight:cooked_billhook_bass_slice",
+      "required": false
+    },
+    {
+      "id": "nomansdelight:cooked_horse_cuts",
+      "required": false
+    },
+    {
+      "id": "nomansdelight:cooked_venison_chop",
+      "required": false
+    },
+    {
+      "id": "nomansdelight:cooked_weeds",
+      "required": false
+    },
+    {
+      "id": "nomansdelight:frog_sandwich",
+      "required": false
+    },
+    {
+      "id": "nomansdelight:fruit_tart",
+      "required": false
+    },
+    {
+      "id": "nomansdelight:horse_wrap",
+      "required": false
+    },
+    {
+      "id": "nomansdelight:living_soup_bowl",
+      "required": false
+    },
+    {
+      "id": "nomansdelight:meat_pie",
+      "required": false
+    },
+    {
+      "id": "nomansdelight:meat_pie_slice",
+      "required": false
+    },
+    {
+      "id": "nomansdelight:nut_bun",
+      "required": false
+    },
+    {
+      "id": "nomansdelight:pesto_pizza",
+      "required": false
+    },
+    {
+      "id": "nomansdelight:pesto_pizza_slice",
+      "required": false
+    },
+    {
+      "id": "nomansdelight:shroomburger",
+      "required": false
+    },
+    {
+      "id": "nomansdelight:smore",
+      "required": false
+    },
+    {
+      "id": "nomansdelight:spore_salad",
+      "required": false
+    },
+    {
+      "id": "nomansdelight:venison_roulade",
+      "required": false
+    },
+    {
+      "id": "nomansdelight:venison_tartare",
+      "required": false
+    },
+    {
+      "id": "nomansland:cooked_billhook_bass",
+      "required": false
+    },
+    {
+      "id": "nomansland:cooked_frog_leg",
+      "required": false
+    },
+    {
+      "id": "nomansland:cooked_venison",
+      "required": false
+    },
+    {
+      "id": "nomansland:fruit_cake",
+      "required": false
+    },
+    {
+      "id": "nomansland:fruit_cake_slice",
+      "required": false
+    },
+    {
+      "id": "nomansland:grilled_mushrooms",
+      "required": false
+    },
+    {
+      "id": "nomansland:hardtack",
+      "required": false
+    },
+    {
+      "id": "nomansland:honeyed_apple",
+      "required": false
+    },
+    {
+      "id": "nomansland:horse_steak",
+      "required": false
+    },
+    {
+      "id": "nomansland:maple_tart",
+      "required": false
+    },
+    {
+      "id": "nomansland:mashed_potatoes_with_mushrooms",
+      "required": false
+    },
+    {
+      "id": "nomansland:pancake",
+      "required": false
+    },
+    {
+      "id": "nomansland:pasta_with_pesto",
+      "required": false
+    },
+    {
+      "id": "nomansland:pear_cobbler",
+      "required": false
+    },
+    {
+      "id": "nomansland:pear_cobbler_slice",
+      "required": false
+    },
+    {
+      "id": "nomansland:salmon_and_pesto_gnocchi",
+      "required": false
+    },
+    {
+      "id": "nomansland:seared_venison",
+      "required": false
+    },
+    {
+      "id": "nomansland:stallion_strip",
+      "required": false
+    },
+    {
+      "id": "nomansland:sweet_tart",
+      "required": false
+    },
+    {
+      "id": "nomansland:syruped_pear",
+      "required": false
+    },
+    {
+      "id": "nomansland:trail_mix",
+      "required": false
+    },
+    {
+      "id": "nomansland:witch_stew",
+      "required": false
+    },
+    {
+      "id": "supplementaries:candy",
+      "required": false
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "variants": {
+    "facing=north,bottom=true": {
+      "model": "woodworks:block/saw",
+      "y": 180
+    },
+    "facing=east,bottom=true": {
+      "model": "woodworks:block/saw",
+      "y": 270
+    },
+    "facing=south,bottom=true": {
+      "model": "woodworks:block/saw"
+    },
+    "facing=west,bottom=true": {
+      "model": "woodworks:block/saw",
+      "y": 90
+    },
+
+    "facing=north,bottom=false": {
+      "model": "woodworks:block/saw",
+      "x": 180
+    },
+    "facing=east,bottom=false": {
+      "model": "woodworks:block/saw",
+      "x": 180,
+      "y": 90
+    },
+    "facing=south,bottom=false": {
+      "model": "woodworks:block/saw",
+      "x": 180,
+      "y": 180
+    },
+    "facing=west,bottom=false": {
+      "model": "woodworks:block/saw",
+      "x": 180,
+      "y": 270
+    }
+  }
+}

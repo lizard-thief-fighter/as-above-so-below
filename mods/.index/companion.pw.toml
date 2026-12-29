@@ -1,0 +1,25 @@
+filename = 'Companion-1.21.1-NeoForge-6.3.1.jar'
+name = 'Companion 🐕'
+side = 'server'
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-mc-versions = [ '1.21.1' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = '6.3.1+neoforge'
+
+[download]
+hash = '44c48bc8b88f6a918ead8de508e68ce13d27858daaf702d26bd9a4c16fa526b67b6bf1aa944b6f93b12fcb6d9354eea0d430f58395b2e0d12a65cd026663f600'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/4w0EzGRW/versions/h972449i/Companion-1.21.1-NeoForge-6.3.1.jar'
+
+[update.modrinth]
+mod-id = '4w0EzGRW'
+version = 'h972449i'
+
+[[x-prismlauncher-dependencies]]
+addonId = '9s6osm5g'
+type = 'OPTIONAL'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'ufdDoWPd'
+type = 'REQUIRED'

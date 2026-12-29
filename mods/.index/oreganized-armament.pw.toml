@@ -1,0 +1,25 @@
+filename = 'Oreganized Armament 5.7.0+mc1.21.1.jar'
+name = 'Oreganized Armament'
+side = ''
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-mc-versions = [ '1.21.1' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = '5.7.0'
+
+[download]
+hash = '2d2aad06f85fb6f9b539c2df9d992571ac1907afd9c18ba77ec7244724484ab838fb7f05f2dbb85db979b651e37216ecaf39e1b659c6298002a4d870c3149ab2'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/QYHZcaIZ/versions/Rv8pAjpv/Oreganized Armament 5.7.0%2Bmc1.21.1.jar'
+
+[update.modrinth]
+mod-id = 'QYHZcaIZ'
+version = 'Rv8pAjpv'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'UnvPGmjo'
+type = 'REQUIRED'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'FP06GTKF'
+type = 'REQUIRED'

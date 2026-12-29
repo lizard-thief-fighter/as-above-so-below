@@ -1,0 +1,32 @@
+filename = 'roxy-1.21.1-NeoForge-0.5.1.jar'
+name = 'Roxy'
+side = 'client'
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-lock-update = false
+x-prismlauncher-mc-versions = [ '1.21.1' ]
+x-prismlauncher-release-type = 'Release'
+x-prismlauncher-version-number = '0.5.1+1.21.1-neoforge'
+
+[download]
+hash = 'fc794cc1d8ef9e4535612ad0cb32f7999d42ee25de8c1aa8b4b2f3816df6067b09e25cd581544b7eb6447f1218f2d41b91ea6c55d292309d5a771edc8ba7223b'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/Ap78bKTp/versions/SQcEe4E5/roxy-1.21.1-NeoForge-0.5.1.jar'
+
+[update.modrinth]
+mod-id = 'Ap78bKTp'
+version = 'SQcEe4E5'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'fxxUqruK'
+type = 'REQUIRED'
+version = 'H3w2nVdU'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'Aqlf1Shp'
+type = 'REQUIRED'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'AANobbMI'
+type = 'REQUIRED'
+version = 'S3DUMfBo'

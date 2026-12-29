@@ -1,0 +1,4 @@
+#Use the Vulgate ore layout. Off leaves ores to vanilla and other mods. Only affects new chunks.
+ores = true
+#Use Vulgate's structure changes: removed, reworked and added structures, their loot, maps and mobs. Off leaves structures to vanilla and other mods. Only affects new chunks, except for mobs, loot and maps.
+structures = true

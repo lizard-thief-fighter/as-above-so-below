@@ -1,0 +1,9 @@
+[
+    {
+        "action": "remove",
+        "items": [
+            "supplementaries:suspicious_gravel_bricks"
+        ],
+        "patterns": []
+    }
+]

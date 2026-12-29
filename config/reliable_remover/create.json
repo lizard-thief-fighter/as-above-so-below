@@ -1,0 +1,17 @@
+[
+    {
+        "action": "remove",
+        "items": [
+            "bits_n_bobs:flywheel_bearing",
+            "create:dough",
+            "create:linear_chassis",
+            "create:secondary_linear_chassis",
+            "create:turntable",
+            "create:experience_nugget",
+            "create:experience_block",
+            "create:sand_paper",
+            "create:red_sand_paper"
+        ],
+        "patterns": []
+    }
+]

@@ -1,0 +1,30 @@
+filename = 'modulation-5.0.3+1.21.1-neoforge.jar'
+name = 'Modulation'
+side = ''
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-lock-update = false
+x-prismlauncher-mc-versions = [ '1.21', '1.21.1' ]
+x-prismlauncher-release-type = 'Release'
+x-prismlauncher-version-number = '5.0.3+1.21.1-neoforge'
+
+[download]
+hash = '0eb162b72fa97645ce02ef1bd1fd13908de8935859c29da0236025850f0398b53894d434413dd2311f499b371db6394498ecc7e17e29a9fa485cbf436d0240be'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/ItRzabx0/versions/jcUjRHim/modulation-5.0.3%2B1.21.1-neoforge.jar'
+
+[update.modrinth]
+mod-id = 'ItRzabx0'
+version = 'jcUjRHim'
+
+[[x-prismlauncher-dependencies]]
+addonId = 's9gIPDom'
+type = 'OPTIONAL'
+
+[[x-prismlauncher-dependencies]]
+addonId = '1eAoo2KR'
+type = 'OPTIONAL'
+
+[[x-prismlauncher-dependencies]]
+addonId = '5pzBXDS3'
+type = 'OPTIONAL'

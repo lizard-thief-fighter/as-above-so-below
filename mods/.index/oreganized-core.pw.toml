@@ -1,0 +1,21 @@
+filename = 'Oreganized Core 5.7.0+mc1.21.1.jar'
+name = 'Oreganized Core'
+side = ''
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-mc-versions = [ '1.21.1' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = '5.7.0'
+
+[download]
+hash = '73c7850f2c3cccca19d6a2da6e95524929092c4fc46b393d0664d0326d580720060010135a21ee5997d59977882b327b8e579a0ede4a337a02baba52fd814e9e'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/FP06GTKF/versions/TsqcZZDy/Oreganized Core 5.7.0%2Bmc1.21.1.jar'
+
+[update.modrinth]
+mod-id = 'FP06GTKF'
+version = 'TsqcZZDy'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'VsM5EDoI'
+type = 'REQUIRED'

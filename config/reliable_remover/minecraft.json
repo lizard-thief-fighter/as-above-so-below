@@ -1,0 +1,26 @@
+[
+    {
+        "action": "remove",
+        "items": [
+            "minecraft:enchanting_table",
+            "minecraft:enchanted_book",
+            "minecraft:lingering_potion",
+            "minecraft:suspicious_stew",
+            "minecraft:tipped_arrow",
+            "minecraft:zombie_head",
+            "minecraft:trapped_chest",
+            "minecraft:experience_bottle",
+            "minecraft:sniffer_egg",
+            "minecraft:torchflower",
+            "minecraft:torchflower_seeds",
+            "minecraft:rabbit_hide",
+            "minecraft:fletching_table",
+            "minecraft:lapis_lazuli",
+            "minecraft:lapis_ore",
+            "minecraft:deepslate_lapis_ore"
+        ],
+        "patterns": [
+            "minecraft:.*concrete(?:_powder)?"
+        ]
+    }
+]

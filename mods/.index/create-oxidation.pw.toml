@@ -1,0 +1,22 @@
+filename = 'createoxidized-neoforge-1.21.1-1.0.0.jar'
+name = 'Create: Oxidation'
+side = 'both'
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-lock-update = false
+x-prismlauncher-mc-versions = [ '1.21.1' ]
+x-prismlauncher-release-type = 'Release'
+x-prismlauncher-version-number = '1.0.0'
+
+[download]
+hash = 'd3f01a3bbaa7ef1e29c2d6242fd70115703a5c8f3a9bb6353f5f3ef96c14c56f75d7dd570f2ac2dd7e588c0da270b107b951af452e781985636bebb151d8ddc3'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/UPyGFGkG/versions/DwIGzdFq/createoxidized-neoforge-1.21.1-1.0.0.jar'
+
+[update.modrinth]
+mod-id = 'UPyGFGkG'
+version = 'DwIGzdFq'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'LNytGWDc'
+type = 'REQUIRED'

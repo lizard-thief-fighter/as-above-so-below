@@ -1,0 +1,18 @@
+filename = "No Man's Bushy Leaves - 1.1.zip"
+name = "No Man's Bushy Leaves"
+side = 'client'
+x-prismlauncher-dependencies = []
+x-prismlauncher-loaders = []
+x-prismlauncher-mc-versions = [ '1.21.1' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = '1.1'
+
+[download]
+hash = '9d2bd9fd9b6e6381c79acea8111ab55aba0639e98a3dfcfbfaeb365c85fd9937b08e38c7e700dca06e6855abc291519cd65aaba7e2950d3bffa7cdb47e478273'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/gemQXPg8/versions/KnlDQ7RR/No Man%27s Bushy Leaves - 1.1.zip'
+
+[update.modrinth]
+mod-id = 'gemQXPg8'
+version = 'KnlDQ7RR'
