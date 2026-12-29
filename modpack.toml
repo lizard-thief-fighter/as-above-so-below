@@ -1,8 +1,8 @@
 [pack]
-name = "as above so below"
+name = "As Above, So Below"
 slug = "as-above-so-below"
 version = "0.1.0"
-summary = "NeoForge 1.21.1 modpack"
+summary = "To accomplish the miracles of one thing."
 
 [versions]
 minecraft = "1.21.1"
