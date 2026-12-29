@@ -1,18 +1,19 @@
-filename = 'gnetum-3.3.7.jar'
+filename = 'gnetum-3.3.8.jar'
 name = 'Gnetum'
-side = 'client'
+side = ''
 x-prismlauncher-dependencies = []
 x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-lock-update = false
 x-prismlauncher-mc-versions = [ '1.21.1' ]
-x-prismlauncher-release-type = 'release'
-x-prismlauncher-version-number = '3.3.7'
+x-prismlauncher-release-type = 'Release'
+x-prismlauncher-version-number = '3.3.8'
 
 [download]
-hash = '15b8007782283b429662e0b4397b6827da5ffde536ab83efbf1fa578bf087968fef6bd0174c76468d955f8782b164f5c04e1becc22dd6012db52c9ce9f376d43'
+hash = '120a33045c0d224d1e273ef2e1896593bd49244eb2ef20f1010f4e97af8f2a5752cc82387c714944b38aed70efb380bcc56bd49291f71b802b6d737d5ced9706'
 hash-format = 'sha512'
 mode = 'url'
-url = 'https://cdn.modrinth.com/data/7MoE34WK/versions/3WifnKNy/gnetum-3.3.7.jar'
+url = 'https://cdn.modrinth.com/data/7MoE34WK/versions/DFoQNZLj/gnetum-3.3.8.jar'
 
 [update.modrinth]
 mod-id = '7MoE34WK'
-version = '3WifnKNy'
+version = 'DFoQNZLj'

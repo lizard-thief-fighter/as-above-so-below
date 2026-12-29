@@ -18,7 +18,13 @@
     "com.teamabnormals.woodworks.client.gui.screens.inventory.SawmillScreen": true,
     "mod.icanttellyou.picturemode.client.gui.PictureModeScreen": true,
     "com.simibubi.create.foundation.blockEntity.behaviour.ValueSettingsScreen": true,
-    "io.github.mortuusars.exposure.client.gui.screen.PhotographScreen": true
+    "io.github.mortuusars.exposure.client.gui.screen.PhotographScreen": true,
+    "de.maxhenkel.corpse.gui.CorpseInventoryScreen": true,
+    "de.maxhenkel.voicechat.gui.onboarding.IntroductionOnboardingScreen": true,
+    "de.maxhenkel.voicechat.gui.onboarding.SkipOnboardingScreen": true,
+    "de.maxhenkel.voicechat.gui.VoiceChatScreen": true,
+    "de.maxhenkel.voicechat.gui.group.JoinGroupScreen": true,
+    "de.maxhenkel.voicechat.gui.VoiceChatSettingsScreen": true
   },
   "hideBackground": {
     "dev.emi.emi.screen.RecipeScreen": true,
@@ -26,6 +32,7 @@
     "net.mehvahdjukaar.supplementaries.client.screens.VariableSizeContainerScreen": true,
     "io.github.mortuusars.chalk.client.gui.screens.ChalkBoxScreen": true,
     "com.teamabnormals.woodworks.client.gui.screens.inventory.SawmillScreen": true,
-    "io.github.mortuusars.exposure.client.gui.screen.PhotographScreen": true
+    "io.github.mortuusars.exposure.client.gui.screen.PhotographScreen": true,
+    "de.maxhenkel.corpse.gui.CorpseInventoryScreen": true
   }
 }

@@ -1,0 +1,324 @@
+{
+  "values": [
+    "minecraft:black_candle",
+    "minecraft:blue_candle",
+    "minecraft:brown_candle",
+    "minecraft:campfire",
+    "minecraft:candle",
+    "minecraft:copper_bulb",
+    "minecraft:cyan_candle",
+    "minecraft:end_rod",
+    "minecraft:exposed_copper_bulb",
+    "minecraft:glowstone",
+    "minecraft:gray_candle",
+    "minecraft:green_candle",
+    "minecraft:jack_o_lantern",
+    "minecraft:lantern",
+    "minecraft:light_blue_candle",
+    "minecraft:light_gray_candle",
+    "minecraft:lime_candle",
+    "minecraft:magenta_candle",
+    "minecraft:ochre_froglight",
+    "minecraft:orange_candle",
+    "minecraft:oxidized_copper_bulb",
+    "minecraft:pearlescent_froglight",
+    "minecraft:pink_candle",
+    "minecraft:purple_candle",
+    "minecraft:red_candle",
+    "minecraft:redstone_lamp",
+    "minecraft:sea_lantern",
+    "minecraft:shroomlight",
+    "minecraft:soul_campfire",
+    "minecraft:soul_lantern",
+    "minecraft:soul_torch",
+    "minecraft:torch",
+    "minecraft:verdant_froglight",
+    "minecraft:waxed_copper_bulb",
+    "minecraft:waxed_exposed_copper_bulb",
+    "minecraft:waxed_oxidized_copper_bulb",
+    "minecraft:waxed_weathered_copper_bulb",
+    "minecraft:weathered_copper_bulb",
+    "minecraft:white_candle",
+    "minecraft:yellow_candle",
+    {
+      "id": "bits_n_bobs:brass_lamp",
+      "required": false
+    },
+    {
+      "id": "bits_n_bobs:headlamp",
+      "required": false
+    },
+    {
+      "id": "bits_n_bobs:lightbulb",
+      "required": false
+    },
+    {
+      "id": "create:rose_quartz_lamp",
+      "required": false
+    },
+    {
+      "id": "infernalexp:dimstone",
+      "required": false
+    },
+    {
+      "id": "infernalexp:glowlight_campfire",
+      "required": false
+    },
+    {
+      "id": "infernalexp:glowlight_lantern",
+      "required": false
+    },
+    {
+      "id": "infernalexp:glowlight_torch",
+      "required": false
+    },
+    {
+      "id": "infernalexp:hollowblight",
+      "required": false
+    },
+    {
+      "id": "infernalexp:hollowbright",
+      "required": false
+    },
+    {
+      "id": "infernalexp:hollowlight",
+      "required": false
+    },
+    {
+      "id": "infernalexp:hollownight",
+      "required": false
+    },
+    {
+      "id": "infernalexp:phosphor_hollowlight",
+      "required": false
+    },
+    {
+      "id": "infernalexp:polished_dimstone",
+      "required": false
+    },
+    {
+      "id": "infernalexp:polished_glowstone",
+      "required": false
+    },
+    {
+      "id": "infernalexp:waxed_glowstone",
+      "required": false
+    },
+    {
+      "id": "nomansland:moonlight_candle",
+      "required": false
+    },
+    {
+      "id": "nomansland:sconce_soul_torch",
+      "required": false
+    },
+    {
+      "id": "nomansland:sconce_torch",
+      "required": false
+    },
+    {
+      "id": "nomansland:vermilion_froglight",
+      "required": false
+    },
+    {
+      "id": "oreganized:lead_bulb",
+      "required": false
+    },
+    {
+      "id": "supplementaries:blackstone_lamp",
+      "required": false
+    },
+    {
+      "id": "supplementaries:candle_holder",
+      "required": false
+    },
+    {
+      "id": "supplementaries:candle_holder_black",
+      "required": false
+    },
+    {
+      "id": "supplementaries:candle_holder_blue",
+      "required": false
+    },
+    {
+      "id": "supplementaries:candle_holder_brown",
+      "required": false
+    },
+    {
+      "id": "supplementaries:candle_holder_cyan",
+      "required": false
+    },
+    {
+      "id": "supplementaries:candle_holder_gray",
+      "required": false
+    },
+    {
+      "id": "supplementaries:candle_holder_green",
+      "required": false
+    },
+    {
+      "id": "supplementaries:candle_holder_light_blue",
+      "required": false
+    },
+    {
+      "id": "supplementaries:candle_holder_light_gray",
+      "required": false
+    },
+    {
+      "id": "supplementaries:candle_holder_lime",
+      "required": false
+    },
+    {
+      "id": "supplementaries:candle_holder_magenta",
+      "required": false
+    },
+    {
+      "id": "supplementaries:candle_holder_orange",
+      "required": false
+    },
+    {
+      "id": "supplementaries:candle_holder_pink",
+      "required": false
+    },
+    {
+      "id": "supplementaries:candle_holder_purple",
+      "required": false
+    },
+    {
+      "id": "supplementaries:candle_holder_red",
+      "required": false
+    },
+    {
+      "id": "supplementaries:candle_holder_white",
+      "required": false
+    },
+    {
+      "id": "supplementaries:candle_holder_yellow",
+      "required": false
+    },
+    {
+      "id": "supplementaries:deepslate_lamp",
+      "required": false
+    },
+    {
+      "id": "supplementaries:end_stone_lamp",
+      "required": false
+    },
+    {
+      "id": "supplementaries:fire_pit",
+      "required": false
+    },
+    {
+      "id": "supplementaries:redstone_illuminator",
+      "required": false
+    },
+    {
+      "id": "supplementaries:redstone_lantern",
+      "required": false
+    },
+    {
+      "id": "supplementaries:sconce",
+      "required": false
+    },
+    {
+      "id": "supplementaries:sconce_glow",
+      "required": false
+    },
+    {
+      "id": "supplementaries:sconce_green",
+      "required": false
+    },
+    {
+      "id": "supplementaries:sconce_lever",
+      "required": false
+    },
+    {
+      "id": "supplementaries:sconce_soul",
+      "required": false
+    },
+    {
+      "id": "supplementaries:stone_lamp",
+      "required": false
+    },
+    {
+      "id": "suppsquared:brass_lantern",
+      "required": false
+    },
+    {
+      "id": "suppsquared:copper_lantern",
+      "required": false
+    },
+    {
+      "id": "suppsquared:crimson_lantern",
+      "required": false
+    },
+    {
+      "id": "suppsquared:gold_candle_holder",
+      "required": false
+    },
+    {
+      "id": "suppsquared:gold_candle_holder_black",
+      "required": false
+    },
+    {
+      "id": "suppsquared:gold_candle_holder_blue",
+      "required": false
+    },
+    {
+      "id": "suppsquared:gold_candle_holder_brown",
+      "required": false
+    },
+    {
+      "id": "suppsquared:gold_candle_holder_cyan",
+      "required": false
+    },
+    {
+      "id": "suppsquared:gold_candle_holder_gray",
+      "required": false
+    },
+    {
+      "id": "suppsquared:gold_candle_holder_green",
+      "required": false
+    },
+    {
+      "id": "suppsquared:gold_candle_holder_light_blue",
+      "required": false
+    },
+    {
+      "id": "suppsquared:gold_candle_holder_light_gray",
+      "required": false
+    },
+    {
+      "id": "suppsquared:gold_candle_holder_lime",
+      "required": false
+    },
+    {
+      "id": "suppsquared:gold_candle_holder_magenta",
+      "required": false
+    },
+    {
+      "id": "suppsquared:gold_candle_holder_orange",
+      "required": false
+    },
+    {
+      "id": "suppsquared:gold_candle_holder_pink",
+      "required": false
+    },
+    {
+      "id": "suppsquared:gold_candle_holder_purple",
+      "required": false
+    },
+    {
+      "id": "suppsquared:gold_candle_holder_red",
+      "required": false
+    },
+    {
+      "id": "suppsquared:gold_candle_holder_white",
+      "required": false
+    },
+    {
+      "id": "suppsquared:gold_candle_holder_yellow",
+      "required": false
+    }
+  ]
+}

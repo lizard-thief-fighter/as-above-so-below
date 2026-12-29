@@ -1,12 +1,12 @@
 [pack]
 name = "As Above, So Below"
 slug = "as-above-so-below"
-version = "0.1.1"
+version = "0.1.2"
 summary = "To accomplish the miracles of one thing."
 
 [versions]
 minecraft = "1.21.1"
-neoforge = "21.1.268"
+neoforge = "21.1.269"
 
 [sync]
 folders = [
@@ -21,4 +21,4 @@ skip = ["*.bak", "*.disabled", "*~", "sodium-fingerprint.json", "resourceful-con
 options = ["version", "resourcePacks", "incompatibleResourcePacks"]
 
 [build]
-bundled_mods = ["equipment_editor", "lizard_core", "vulgate"]
+bundled_mods = ["equipment_editor", "lizardcore", "vulgate"]

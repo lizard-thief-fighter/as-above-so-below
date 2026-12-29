@@ -50,6 +50,10 @@
     {
       "id": "nomansland:warding_bandage",
       "required": false
+    },
+    {
+      "id": "lizardcore:firestarter",
+      "required": false
     }
   ]
 }

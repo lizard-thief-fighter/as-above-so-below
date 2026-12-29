@@ -1,0 +1,343 @@
+[combat]
+	#round up to whole blocks, at least 1x1x1
+	#overrides in the lizardcore:hitbox data map
+	full_hitboxes = true
+
+	[combat.parrying]
+		#right click w/ #lizardcore:parry_melee / parry_missile weapon to block
+		#stun on parry, crit afterwards if timed well
+		#swords can parry arrows, taking the projectile
+		enabled = true
+		#window for a well timed parry, from raising the weapon
+		# Default: 10
+		# Range: 0 ~ 200
+		perfect_ticks = 10
+		#wait before blocking again, after a parry or letting go
+		# Default: 10
+		# Range: 0 ~ 600
+		recovery_ticks = 10
+		#walk speed multiplier
+		# Default: 0.8
+		# Range: 0.0 ~ 1.0
+		block_speed = 0.8
+		# Default: 10
+		# Range: 0 ~ 600
+		stun_ticks = 10
+		#time after the stun to land the parry crit
+		# Default: 10
+		# Range: 0 ~ 600
+		exposed_grace_ticks = 10
+		#0.5 = +50%, only #lizardcore:can_parry_crit weapons
+		# Default: 0.5
+		# Range: 0.0 ~ 10.0
+		parry_crit_bonus = 0.5
+		#only #lizardcore:can_jump_crit weapons
+		# Default: 0.5
+		# Range: 0.0 ~ 10.0
+		jump_crit_bonus = 0.5
+		#degrees off straight back
+		# Default: 30.0
+		# Range: 0.0 ~ 180.0
+		deflect_angle = 30.0
+
+	[archery.bow_draw]
+		#bows need a minimum draw, aim gets worse the longer you hold
+		enabled = true
+		#full draw is 20
+		# Default: 16
+		# Range: 1 ~ 20
+		min_draw_ticks = 16
+		#before full draw, vanilla is 1.0
+		# Default: 1.0
+		# Range: 0.0 ~ 20.0
+		early_spread = 1.0
+		#perfect aim and crits for this long after full draw
+		# Default: 10
+		# Range: 0 ~ 200
+		grace_ticks = 10
+		#after the grace period
+		# Default: 0.1
+		# Range: 0.0 ~ 10.0
+		spread_per_tick = 0.1
+		# Default: 3.0
+		# Range: 0.0 ~ 20.0
+		max_spread = 3.0
+
+	[archery.arrow_damage]
+		#no randomness
+		enabled = true
+		# Default: 5
+		# Range: 0 ~ 1000
+		bow = 5
+		# Default: 8
+		# Range: 0 ~ 1000
+		bow_crit = 8
+		# Default: 10
+		# Range: 0 ~ 1000
+		crossbow = 10
+		apply_to_mobs = false
+
+	[archery.projectile_speed]
+		#multipliers
+		enabled = true
+		#vanilla full draw is 3.0 blocks/tick
+		# Default: 1.0
+		# Range: 0.1 ~ 10.0
+		bow = 1.0
+		#vanilla is 3.15 blocks/tick for arrows, 1.6 for fireworks
+		# Default: 1.0
+		# Range: 0.1 ~ 10.0
+		crossbow = 1.0
+		#gravity scales to match, so they still aim right
+		# Default: 0.75
+		# Range: 0.1 ~ 10.0
+		enemy = 0.75
+
+	[archery.sniping]
+		#gravity multipliers for bow and crossbow arrows
+		enabled = true
+		# Default: 0.25
+		# Range: 0.0 ~ 1.0
+		player_gravity = 0.25
+		#mobs aim for vanilla gravity, below 1 they overshoot
+		# Default: 1.0
+		# Range: 0.0 ~ 1.0
+		mob_gravity = 1.0
+
+	[archery.arrow_drops]
+		#mobs drop the arrows they were shot with
+		##lizardcore:drops_normal_arrow drop as plain arrows
+		enabled = true
+		#per arrow
+		# Default: 0.5
+		# Range: 0.0 ~ 1.0
+		chance = 0.5
+
+[mobs]
+	#for #lizardcore:no_babies
+	adults_only = true
+	#no monsters spawn in daytime under #lizardcore:sunlit_leaves
+	sunlit_leaves = true
+	#removes drops listed in data/lizardcore/loot_modifiers
+	#no gear drops from #lizardcore:no_equipment_drops
+	loot_tables = true
+
+	[mobs.skeleton_rework]
+		#swap to a wooden sword when hit in melee or out of arrows, keep their distance otherwise
+		enabled = true
+		#strays and bogged too
+		# Default: 12.0
+		# Range: 1.0 ~ 1024.0
+		health = 12.0
+		#back to the bow past this, pillagers use it too
+		# Default: 8.0
+		# Range: 0.0 ~ 64.0
+		bow_range = 8.0
+		#only w/ a bow out
+		# Default: 5.0
+		# Range: 0.0 ~ 64.0
+		flee_range = 5.0
+		#wait before they can hit after swapping to melee, pillagers use it too
+		# Default: 10
+		# Range: 0 ~ 200
+		swap_ticks = 10
+		#then melee at any range until the target is gone
+		# Default: 5
+		# Range: 1 ~ 1000
+		arrows = 5
+
+	[mobs.pillager_rework]
+		#fetch backup, swap to swords up close, split into melee/ranged squads
+		enabled = true
+		#copper knife, or copper sword w/o farmer's delight
+		# Default: 4.0
+		# Range: 0.0 ~ 64.0
+		sword_range = 4.0
+		#named ones stay
+		flee_when_alone = true
+		#only while fleeing, after 2 sec
+		despawn_when_unseen = true
+
+	[mobs.spider_rework]
+		##lizardcore:spider_rework shoot slowing webs
+		enabled = true
+		#ticks between webs
+		# Default: 160
+		# Range: 1 ~ 6000
+		interval = 160
+		# Default: 6.0
+		# Range: 0.0 ~ 64.0
+		min_range = 6.0
+		# Default: 20.0
+		# Range: 0.0 ~ 64.0
+		max_range = 20.0
+		# Default: 100
+		# Range: 1 ~ 6000
+		slowness_ticks = 100
+		# Default: 1
+		# Range: 1 ~ 10
+		slowness_level = 1
+		#blocks/tick, snowballs are 1.5
+		# Default: 1.6
+		# Range: 0.1 ~ 5.0
+		web_speed = 1.6
+
+	[mobs.creeper_rework]
+		#no block damage, spread glow lichen instead
+		enabled = true
+		#chance per exposed face in the blast
+		# Default: 0.35
+		# Range: 0.0 ~ 1.0
+		lichen_coverage = 0.35
+
+[mining]
+	##lizardcore:iron_tier_drills and drills on contraptions mine like an iron pick
+	#needs create
+	drill_mining_level = true
+
+	[mining.needs_tool]
+		##lizardcore:needs_tool blocks can't be broken w/o the right tool
+		#broken tools count as hands
+		enabled = true
+		#covers every block that needs a tool to drop
+		tool_required_for_drops = true
+
+	[mining.layered_mining_level]
+		#in the depths, tools also can't harvest #lizardcore:depths/<tier tag>
+		#e.g. depths/minecraft/incorrect_for_iron_tool
+		enabled = true
+		#the depths start below this in the overworld
+		# Default: 20
+		# Range: -2048 ~ 2048
+		depths_y = 20
+		#count as the depths everywhere
+		nether_and_end = false
+
+	[mining.explosion_mining_level]
+		#only break what their tier can mine, set in the lizardcore:explosion_tier data map
+		enabled = true
+		#for anything not in the data map, beds and anchors included
+		#empty = vanilla
+		default_tier = "minecraft:incorrect_for_netherite_tool"
+
+[tools]
+	#items stop at 0 durability instead of vanishing, can be repaired
+	broken_items = true
+	#hoes strip, scrape and unwax, axes don't anymore
+	#also mine as an axe, shovel and pick of their tier at half speed
+	adzes = true
+	#point to the nearest known nether portal in the nether, end gateway in the end
+	portal_compasses = true
+
+	[tools.prospecting_kit]
+		#right click stone to list the biome's #lizardcore:prospectable and no man's land veins
+		enabled = true
+		#ticks
+		# Default: 40
+		# Range: 0 ~ 6000
+		cooldown = 40
+
+	[tools.tuning_fork]
+		#dings brighter the closer the nearest #lizardcore:tuning_forkable or vein is
+		#offhand item w/ a lizardcore:tuner entry narrows it down
+		enabled = true
+		#ticks
+		# Default: 20
+		# Range: 0 ~ 6000
+		cooldown = 20
+		#blocks, the ding changes at 4, 16 and 32 chunks
+		# Default: 1024
+		# Range: 16 ~ 4096
+		radius = 1024
+
+[crafting]
+	#flint tools (wooden) from flint
+	#copper tools (stone) from copper + tool handles
+	#iron tools on the smithing table
+	#copper armor (chainmail) and shears from copper
+	#one hook per craft
+	#vanilla recipes for these are off
+	tool_rework = true
+	#mud cob, mud bricks, firestarter, campfire glass and bottles
+	#pebble cobblestone, 2x2 kiln (furnace) and crafting table
+	#blast furnace from #lizardcore:blast_bricks
+	#iron/lead smithing table, stone cauldron, copper tree tap
+	#stone ores mine at flint tier, kilns refuse #lizardcore:kiln_refuses
+	early_game = true
+	#permanent 3x3 crafting in your inventory, kept on death
+	toolbelt = true
+	#blast metal items back into metal, based on their cheapest recipe
+	#skips #lizardcore:not_recyclable
+	metal_recycling = true
+	#right click a cogwheel w/ an ingot
+	#iron, copper, gold, lead, zinc, brass, netherite or andesite alloy
+	#needs bits 'n' bobs
+	metal_cogwheels = true
+
+[player]
+	#one food per #lizardcore:food_groups/* while digesting
+	#needs melancholic hunger
+	food_groups = true
+	#no offhand use or placing while holding food
+	food_blocks_offhand = true
+
+	[player.no_fluid_climbing]
+		#only in fluids that flow down, riptide and climbable blocks still work
+		enabled = true
+		#slowest you sink, blocks/sec
+		# Default: 2.0
+		# Range: 0.0 ~ 20.0
+		sink_speed = 2.0
+
+	[player.fall_damage]
+		#vanilla is 3, mobs w/ their own safe height keep it
+		# Default: 4.0
+		# Range: 0.0 ~ 1024.0
+		min_height = 4.0
+
+[world]
+	#weathered copper drops unweathered, waxed stays waxed
+	fresh_copper_drops = true
+	#from buckets, until something holds them
+	placed_fluids_fall = true
+	##lizardcore:unplaceable_torches
+	no_torch_placing = true
+	torchflower_light = true
+	azalea_no_tree = true
+	#torches and no man's land sconces in structures become supplementaries sconces
+	sconce_swap = true
+	no_nether_portals = false
+	no_stronghold_portal_room = false
+
+	[world.workstation_swap]
+		enabled = true
+		#"profession|block", e.g. "minecraft:fletcher|minecraft:crafting_table"
+		#the original still works, blocks that are already a workstation or other poi are skipped
+		rules = []
+
+[interface]
+	#lizard core's stay
+	no_advancements = false
+	no_recipe_book = true
+	#no template slot art or onboarding tooltips
+	smithing_table_cleanup = true
+	#no "applies to" lines on templates
+	smithing_tooltip_cleanup = true
+	#in bed instead of chat
+	sleep_tips = true
+	#f3+t, f3+h and f3+f4 still work
+	no_debug_screen = true
+	#copies config/lizardcore/defaultoptions.txt to options.txt on first launch
+	default_options = true
+
+	[interface.renames]
+		enabled = true
+		#"id_token|From|To", for block/item/entity names w/ _id_token in the lang key
+		rules = ["dark_oak|Dark Oak|Yew", "jungle|Jungle|Mahogany", "wooden_pickaxe|Wooden|Flint", "wooden_axe|Wooden|Flint", "wooden_hoe|Wooden|Flint", "wooden_spear|Wooden|Flint", "stone_pickaxe|Stone|Copper", "stone_axe|Stone|Copper", "stone_hoe|Stone|Copper", "stone_shovel|Stone|Copper", "stone_sword|Stone|Copper", "stone_spear|Stone|Copper", "=block.minecraft.furnace|Furnace|Kiln", "=container.furnace|Furnace|Kiln", "=item.minecraft.brick|Brick|Clay Brick", "=block.minecraft.bricks|Bricks|Clay Bricks", "=block.minecraft.brick_slab|Brick|Clay Brick", "=block.minecraft.brick_stairs|Brick|Clay Brick", "=block.minecraft.brick_wall|Brick|Clay Brick", "=block.minecraft.tripwire_hook|Tripwire Hook|Hook", "=block.minecraft.redstone_torch|Redstone Torch|Redstone Node", "=block.minecraft.redstone_wall_torch|Redstone Wall Torch|Redstone Node", "=item.minecraft.chainmail_helmet|Chainmail|Copper", "=item.minecraft.chainmail_chestplate|Chainmail|Copper", "=item.minecraft.chainmail_leggings|Chainmail|Copper", "=item.minecraft.chainmail_boots|Chainmail|Copper", "=block.supplementaries.crank|Crank|Redstone Crank", "=block.create.hand_crank|Hand Crank|Mechanical Crank", "enderman|Enderman|Ender", "frienderman|Frienderman|Friender", "stone!end_stone!c_stones|Stone|Shale", "cobblestone|Cobblestone|Cobbleshale", "cobbled_deepslate|Cobbled Deepslate|Cobbleslate", "deepslate|Deepslate|Slate"]
+
+[performance]
+	#parallel /locate, structure locating and map biome previews
+	fast_locate = true
+	climate_cache = true
+	#lambdynamiclights, no man's land, modernfix
+	leak_fixes = true

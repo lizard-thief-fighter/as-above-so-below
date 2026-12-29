@@ -1,0 +1,1052 @@
+[stackSizes]
+"*" = 99
+"#aasb:stacks_to_9" = 9
+"#aasb:stacks_to_1" = 1
+
+[[rules]]
+items = [
+    "minecraft:wooden_pickaxe",
+    "minecraft:wooden_sword",
+    "minecraft:wooden_spear",
+    "minecraft:wooden_axe",
+    "minecraft:wooden_shovel",
+    "minecraft:wooden_hoe",
+    "farmersdelight:flint_knife",
+    "minecraft:leather_helmet",
+    "minecraft:leather_chestplate",
+    "minecraft:leather_leggings",
+    "minecraft:leather_boots",
+]
+durability = 64
+
+[[rules]]
+items = [
+    "minecraft:stone_pickaxe",
+    "minecraft:stone_sword",
+    "minecraft:stone_spear",
+    "minecraft:stone_axe",
+    "minecraft:stone_shovel",
+    "minecraft:stone_hoe",
+    "minecraft:chainmail_helmet",
+    "minecraft:chainmail_chestplate",
+    "minecraft:chainmail_leggings",
+    "minecraft:chainmail_boots",
+]
+durability = 512
+
+[[rules]]
+items = [
+    "minecraft:golden_pickaxe",
+    "minecraft:golden_sword",
+    "minecraft:golden_spear",
+    "minecraft:golden_axe",
+    "minecraft:golden_shovel",
+    "minecraft:golden_hoe",
+    "minecraft:bow",
+    "minecraft:golden_helmet",
+    "minecraft:golden_chestplate",
+    "minecraft:golden_leggings",
+    "minecraft:golden_boots",
+]
+durability = 1024
+
+[[rules]]
+items = [
+    "minecraft:iron_pickaxe",
+    "minecraft:iron_sword",
+    "minecraft:iron_spear",
+    "minecraft:iron_axe",
+    "minecraft:iron_shovel",
+    "minecraft:iron_hoe",
+    "minecraft:shears",
+    "minecraft:crossbow",
+    "minecraft:iron_helmet",
+    "minecraft:iron_chestplate",
+    "minecraft:iron_leggings",
+    "minecraft:iron_boots",
+]
+durability = 2048
+
+[[rules]]
+items = [
+    "minecraft:wooden_pickaxe",
+    "minecraft:wooden_axe",
+    "minecraft:wooden_shovel",
+    "farmersdelight:flint_knife",
+]
+miningSpeed = 2
+
+[[rules]]
+items = [
+    "minecraft:stone_pickaxe",
+    "minecraft:stone_axe",
+    "minecraft:stone_shovel",
+    "minecraft:stone_hoe",
+    "lizardcore:copper_knife",
+]
+miningSpeed = 4
+
+[[rules]]
+items = [
+    "minecraft:golden_pickaxe",
+    "minecraft:golden_axe",
+    "minecraft:golden_shovel",
+    "minecraft:golden_hoe",
+    "farmersdelight:golden_knife",
+]
+miningSpeed = 10
+
+[[rules]]
+items = [
+    "minecraft:iron_pickaxe",
+    "minecraft:iron_axe",
+    "minecraft:iron_shovel",
+    "minecraft:iron_hoe",
+    "farmersdelight:iron_knife",
+]
+miningSpeed = 12
+
+[[rules]]
+items = [
+    "minecraft:netherite_pickaxe",
+    "minecraft:netherite_axe",
+    "minecraft:netherite_shovel",
+    "minecraft:netherite_hoe",
+    "farmersdelight:netherite_knife",
+]
+miningSpeed = 24
+
+[[rules]]
+items = [
+    "minecraft:diamond_pickaxe",
+    "minecraft:diamond_axe",
+    "minecraft:diamond_shovel",
+    "minecraft:diamond_hoe",
+    "farmersdelight:diamond_knife",
+]
+miningSpeed = 20
+
+[[rules]]
+items = [
+    "minecraft:diamond_pickaxe",
+    "minecraft:diamond_sword",
+    "minecraft:diamond_spear",
+    "minecraft:diamond_axe",
+    "minecraft:diamond_shovel",
+    "minecraft:diamond_hoe",
+    "minecraft:diamond_helmet",
+    "minecraft:diamond_chestplate",
+    "minecraft:diamond_leggings",
+    "minecraft:diamond_boots",
+]
+durability = 4096
+
+[[rules]]
+items = [
+    "minecraft:netherite_pickaxe",
+    "minecraft:netherite_sword",
+    "minecraft:netherite_spear",
+    "minecraft:netherite_axe",
+    "minecraft:netherite_shovel",
+    "minecraft:netherite_hoe",
+    "farmersdelight:netherite_knife",
+    "minecraft:netherite_helmet",
+    "minecraft:netherite_chestplate",
+    "minecraft:netherite_leggings",
+    "minecraft:netherite_boots",
+]
+durability = 4096
+unbreakable = true
+
+[[rules]]
+items = [
+    "minecraft:golden_pickaxe",
+    "minecraft:golden_axe",
+    "minecraft:golden_shovel",
+    "minecraft:golden_hoe",
+]
+enchantments = {"minecraft:fortune" = 1}
+
+[[rules]]
+items = [
+    "minecraft:golden_sword",
+    "minecraft:golden_spear",
+    "farmersdelight:golden_knife",
+]
+enchantments = {"minecraft:looting" = 1}
+
+[[rules]]
+items = [
+    "farmersdelight:iron_knife",
+    "farmersdelight:golden_knife",
+    "farmersdelight:diamond_knife",
+    "farmersdelight:netherite_knife",
+    "lizardcore:copper_knife",
+    "nomansdelight:cleaver",
+]
+unbreakable = true
+
+[[rules]]
+items = [
+    "minecraft:wooden_sword",
+    "minecraft:wooden_axe",
+    "minecraft:wooden_spear",
+    "farmersdelight:flint_knife",
+    "minecraft:wooden_hoe",
+    "minecraft:wooden_pickaxe",
+    "minecraft:wooden_shovel",
+]
+attackDamage = 3
+
+[[rules]]
+items = [
+    "minecraft:stone_sword",
+    "minecraft:stone_axe",
+    "minecraft:stone_spear",
+    "lizardcore:copper_knife",
+    "minecraft:stone_hoe",
+    "minecraft:stone_pickaxe",
+    "minecraft:stone_shovel",
+]
+attackDamage = 5
+
+[[rules]]
+items = [
+    "minecraft:iron_sword",
+    "minecraft:iron_axe",
+    "minecraft:iron_spear",
+    "farmersdelight:iron_knife",
+    "minecraft:iron_hoe",
+    "minecraft:iron_pickaxe",
+    "minecraft:iron_shovel",
+    "minecraft:golden_sword",
+    "minecraft:golden_axe",
+    "minecraft:golden_spear",
+    "farmersdelight:golden_knife",
+    "minecraft:golden_hoe",
+    "minecraft:golden_pickaxe",
+    "minecraft:golden_shovel",
+]
+attackDamage = 7
+
+[[rules]]
+items = [
+    "minecraft:netherite_sword",
+    "minecraft:netherite_axe",
+    "minecraft:netherite_spear",
+    "farmersdelight:netherite_knife",
+    "minecraft:netherite_hoe",
+    "minecraft:netherite_pickaxe",
+    "minecraft:netherite_shovel",
+    "minecraft:diamond_sword",
+    "minecraft:diamond_axe",
+    "minecraft:diamond_spear",
+    "farmersdelight:diamond_knife",
+    "minecraft:diamond_hoe",
+    "minecraft:diamond_pickaxe",
+    "minecraft:diamond_shovel",
+]
+attackDamage = 9
+
+[[rules]]
+items = [
+    "minecraft:wooden_sword",
+    "minecraft:stone_sword",
+    "minecraft:iron_sword",
+    "minecraft:golden_sword",
+    "minecraft:diamond_sword",
+    "minecraft:netherite_sword",
+]
+attackSpeed = 1.6
+
+[[rules]]
+items = [
+    "minecraft:wooden_axe",
+    "minecraft:stone_axe",
+    "minecraft:iron_axe",
+    "minecraft:golden_axe",
+    "minecraft:diamond_axe",
+    "minecraft:netherite_axe",
+]
+attackSpeed = 1.4
+
+[[rules]]
+items = [
+    "minecraft:wooden_spear",
+    "minecraft:stone_spear",
+    "minecraft:iron_spear",
+    "minecraft:golden_spear",
+    "minecraft:diamond_spear",
+    "minecraft:netherite_spear",
+]
+attackSpeed = 1.2
+
+[[rules]]
+items = [
+    "farmersdelight:flint_knife",
+    "lizardcore:copper_knife",
+    "farmersdelight:iron_knife",
+    "farmersdelight:golden_knife",
+    "farmersdelight:diamond_knife",
+    "farmersdelight:netherite_knife",
+]
+attackSpeed = 1.8
+
+[[rules]]
+items = [
+    "minecraft:wooden_hoe",
+    "minecraft:stone_hoe",
+    "minecraft:iron_hoe",
+    "minecraft:golden_hoe",
+    "minecraft:diamond_hoe",
+    "minecraft:netherite_hoe",
+]
+attackSpeed = 1.0
+
+[[rules]]
+items = [
+    "minecraft:wooden_pickaxe",
+    "minecraft:stone_pickaxe",
+    "minecraft:iron_pickaxe",
+    "minecraft:golden_pickaxe",
+    "minecraft:diamond_pickaxe",
+    "minecraft:netherite_pickaxe",
+]
+attackSpeed = 0.8
+
+[[rules]]
+items = [
+    "minecraft:wooden_shovel",
+    "minecraft:stone_shovel",
+    "minecraft:iron_shovel",
+    "minecraft:golden_shovel",
+    "minecraft:diamond_shovel",
+    "minecraft:netherite_shovel",
+]
+attackSpeed = 0.6
+
+[[rules]]
+items = [
+    "minecraft:wooden_shovel",
+    "minecraft:stone_shovel",
+    "minecraft:iron_shovel",
+    "minecraft:golden_shovel",
+    "minecraft:diamond_shovel",
+    "minecraft:netherite_shovel",
+]
+enchantments = {"minecraft:knockback" = 1}
+
+[[rules]]
+items = [
+    "create:builders_tea",
+    "create:honeyed_apple",
+    "farmersdelight:bacon",
+    "farmersdelight:cabbage",
+    "farmersdelight:cabbage_leaf",
+    "farmersdelight:chicken_cuts",
+    "farmersdelight:cod_slice",
+    "farmersdelight:cooked_rice",
+    "farmersdelight:ham",
+    "farmersdelight:minced_beef",
+    "farmersdelight:mutton_chops",
+    "farmersdelight:onion",
+    "farmersdelight:pie_crust",
+    "farmersdelight:pumpkin_slice",
+    "farmersdelight:raw_pasta",
+    "farmersdelight:salmon_slice",
+    "farmersdelight:tomato",
+    "farmersdelight:tomato_sauce",
+    "farmersdelight:wheat_dough",
+    "minecraft:apple",
+    "minecraft:beef",
+    "minecraft:beetroot",
+    "minecraft:carrot",
+    "minecraft:chicken",
+    "minecraft:chorus_fruit",
+    "minecraft:cod",
+    "minecraft:dried_kelp",
+    "minecraft:enchanted_golden_apple",
+    "minecraft:glow_berries",
+    "minecraft:golden_apple",
+    "minecraft:honey_bottle",
+    "minecraft:melon_slice",
+    "minecraft:mutton",
+    "minecraft:ominous_bottle",
+    "minecraft:poisonous_potato",
+    "minecraft:porkchop",
+    "minecraft:potato",
+    "minecraft:pufferfish",
+    "minecraft:rabbit",
+    "minecraft:rotten_flesh",
+    "minecraft:salmon",
+    "minecraft:spider_eye",
+    "minecraft:sweet_berries",
+    "minecraft:tropical_fish",
+    "nomansdelight:billhook_bass_slice",
+    "nomansdelight:horse_cuts",
+    "nomansdelight:venison_chop",
+    "nomansland:billhook_bass",
+    "nomansland:frog_leg",
+    "nomansland:maple_syrup_bottle",
+    "nomansland:pear",
+    "nomansland:pesto_bottle",
+    "nomansland:pine_nuts",
+    "nomansland:raw_horse",
+    "nomansland:raw_venison",
+    "nomansland:walnuts",
+]
+nutrition = 0
+saturationModifier = 0.0
+
+[[rules]]
+items = [
+    "farmersdelight:pumpkin_pie_slice",
+]
+nutrition = 1
+saturationModifier = 0.55
+
+[[rules]]
+items = [
+    "farmersdelight:cooked_chicken_cuts",
+    "farmersdelight:cooked_cod_slice",
+    "farmersdelight:cooked_mutton_chops",
+    "farmersdelight:cooked_salmon_slice",
+    "nomansdelight:cooked_billhook_bass_slice",
+]
+nutrition = 1
+saturationModifier = 0.6
+
+[[rules]]
+items = [
+    "nomansland:pear_cobbler_slice",
+]
+nutrition = 1
+saturationModifier = 0.65
+
+[[rules]]
+items = [
+    "farmersdelight:sweet_berry_cookie",
+]
+nutrition = 1
+saturationModifier = 0.88
+
+[[rules]]
+items = [
+    "farmersdelight:honey_cookie",
+    "minecraft:baked_potato",
+    "minecraft:cookie",
+    "supplementaries:candy",
+]
+nutrition = 1
+saturationModifier = 1.0
+
+[[rules]]
+items = [
+    "minecraft:mushroom_stew",
+    "nomansland:grilled_mushrooms",
+]
+nutrition = 2
+saturationModifier = 0.3
+
+[[rules]]
+items = [
+    "nomansland:trail_mix",
+]
+nutrition = 2
+saturationModifier = 0.42
+
+[[rules]]
+items = [
+    "brewinandchewin:jerky",
+    "farmersdelight:beef_patty",
+    "farmersdelight:cooked_bacon",
+    "farmersdelight:fried_egg",
+    "minecraft:cooked_beef",
+    "minecraft:cooked_chicken",
+    "minecraft:cooked_cod",
+    "minecraft:cooked_mutton",
+    "minecraft:cooked_porkchop",
+    "minecraft:cooked_salmon",
+    "nomansdelight:cooked_horse_cuts",
+    "nomansdelight:cooked_venison_chop",
+    "nomansland:cooked_billhook_bass",
+]
+nutrition = 2
+saturationModifier = 0.6
+
+[[rules]]
+items = [
+    "nomansland:sweet_tart",
+]
+nutrition = 2
+saturationModifier = 0.65
+
+[[rules]]
+items = [
+    "nomansdelight:fruit_tart",
+]
+nutrition = 2
+saturationModifier = 0.71
+
+[[rules]]
+items = [
+    "farmersdelight:kelp_roll_slice",
+]
+nutrition = 2
+saturationModifier = 0.73
+
+[[rules]]
+items = [
+    "farmersdelight:cod_roll",
+    "farmersdelight:salmon_roll",
+    "nomansdelight:billhook_bass_roll",
+]
+nutrition = 2
+saturationModifier = 0.78
+
+[[rules]]
+items = [
+    "nomansland:honeyed_apple",
+]
+nutrition = 2
+saturationModifier = 0.82
+
+[[rules]]
+items = [
+    "farmersdelight:cake_slice",
+]
+nutrition = 2
+saturationModifier = 0.86
+
+[[rules]]
+items = [
+    "minecraft:bread",
+    "nomansland:maple_tart",
+]
+nutrition = 2
+saturationModifier = 0.9
+
+[[rules]]
+items = [
+    "nomansland:hardtack",
+]
+nutrition = 2
+saturationModifier = 1.0
+
+[[rules]]
+items = [
+    "brewinandchewin:kimchi",
+    "farmersdelight:mixed_salad",
+]
+nutrition = 3
+saturationModifier = 0.3
+
+[[rules]]
+items = [
+    "farmersdelight:dumplings",
+]
+nutrition = 3
+saturationModifier = 0.54
+
+[[rules]]
+items = [
+    "minecraft:cooked_rabbit",
+    "nomansland:cooked_frog_leg",
+    "nomansland:cooked_venison",
+    "nomansland:horse_steak",
+]
+nutrition = 3
+saturationModifier = 0.6
+
+[[rules]]
+items = [
+    "nomansdelight:venison_tartare",
+]
+nutrition = 3
+saturationModifier = 0.61
+
+[[rules]]
+items = [
+    "brewinandchewin:pickled_pickles",
+    "farmersdelight:melon_popsicle",
+    "farmersdelight:stuffed_pumpkin",
+    "nomansdelight:nut_bun",
+]
+nutrition = 3
+saturationModifier = 0.65
+
+[[rules]]
+items = [
+    "incubation:scrambled_eggs",
+]
+nutrition = 3
+saturationModifier = 0.67
+
+[[rules]]
+items = [
+    "nomansland:fruit_cake_slice",
+]
+nutrition = 3
+saturationModifier = 0.78
+
+[[rules]]
+items = [
+    "brewinandchewin:flaxen_cheese_wedge",
+    "brewinandchewin:scarlet_cheese_wedge",
+]
+nutrition = 3
+saturationModifier = 0.8
+
+[[rules]]
+items = [
+    "nomansland:syruped_pear",
+]
+nutrition = 3
+saturationModifier = 0.85
+
+[[rules]]
+items = [
+    "create:sweet_roll",
+]
+nutrition = 3
+saturationModifier = 0.88
+
+[[rules]]
+items = [
+    "nomansdelight:lavender_tea",
+]
+nutrition = 3
+saturationModifier = 1.0
+
+[[rules]]
+items = [
+    "farmersdelight:cabbage_rolls",
+    "farmersdelight:nether_salad",
+    "nomansdelight:spore_salad",
+    "nomansland:witch_stew",
+]
+nutrition = 4
+saturationModifier = 0.3
+
+[[rules]]
+items = [
+    "farmersdelight:chicken_soup",
+]
+nutrition = 4
+saturationModifier = 0.44
+
+[[rules]]
+items = [
+    "farmersdelight:barbecue_stick",
+]
+nutrition = 4
+saturationModifier = 0.45
+
+[[rules]]
+items = [
+    "brewinandchewin:kippers",
+]
+nutrition = 4
+saturationModifier = 0.47
+
+[[rules]]
+items = [
+    "farmersdelight:grilled_salmon",
+]
+nutrition = 4
+saturationModifier = 0.51
+
+[[rules]]
+items = [
+    "minecraft:pumpkin_pie",
+]
+nutrition = 4
+saturationModifier = 0.55
+
+[[rules]]
+items = [
+    "farmersdelight:pumpkin_soup",
+]
+nutrition = 4
+saturationModifier = 0.57
+
+[[rules]]
+items = [
+    "farmersdelight:smoked_ham",
+]
+nutrition = 4
+saturationModifier = 0.6
+
+[[rules]]
+items = [
+    "farmersdelight:fruit_salad",
+]
+nutrition = 4
+saturationModifier = 0.61
+
+[[rules]]
+items = [
+    "brewinandchewin:pizza_slice",
+    "farmersdelight:chicken_sandwich",
+]
+nutrition = 4
+saturationModifier = 0.62
+
+[[rules]]
+items = [
+    "farmersdelight:beef_stew",
+]
+nutrition = 4
+saturationModifier = 0.63
+
+[[rules]]
+items = [
+    "nomansland:pear_cobbler",
+]
+nutrition = 4
+saturationModifier = 0.65
+
+[[rules]]
+items = [
+    "brewinandchewin:sweet_berry_jam",
+    "nomansland:pear_juice",
+]
+nutrition = 4
+saturationModifier = 0.74
+
+[[rules]]
+items = [
+    "farmersdelight:dog_food",
+]
+nutrition = 4
+saturationModifier = 0.75
+
+[[rules]]
+items = [
+    "farmersdelight:stuffed_potato",
+    "farmersdelight:sweet_berry_cheesecake_slice",
+]
+nutrition = 4
+saturationModifier = 0.79
+
+[[rules]]
+items = [
+    "create:bar_of_chocolate",
+    "farmersdelight:chocolate_pie_slice",
+]
+nutrition = 4
+saturationModifier = 0.94
+
+[[rules]]
+items = [
+    "brewinandchewin:cocoa_fudge",
+]
+nutrition = 4
+saturationModifier = 1.0
+
+[[rules]]
+items = [
+    "farmersdelight:ratatouille",
+    "minecraft:beetroot_soup",
+    "minecraft:golden_carrot",
+]
+nutrition = 5
+saturationModifier = 0.3
+
+[[rules]]
+items = [
+    "farmersdelight:mushroom_rice",
+]
+nutrition = 5
+saturationModifier = 0.47
+
+[[rules]]
+items = [
+    "farmersdelight:vegetable_soup",
+]
+nutrition = 5
+saturationModifier = 0.5
+
+[[rules]]
+items = [
+    "nomansdelight:billhook_bass_with_eggs",
+]
+nutrition = 5
+saturationModifier = 0.52
+
+[[rules]]
+items = [
+    "farmersdelight:fried_rice",
+]
+nutrition = 5
+saturationModifier = 0.55
+
+[[rules]]
+items = [
+    "nomansland:stallion_strip",
+]
+nutrition = 5
+saturationModifier = 0.56
+
+[[rules]]
+items = [
+    "farmersdelight:vegetable_noodles",
+]
+nutrition = 5
+saturationModifier = 0.58
+
+[[rules]]
+items = [
+    "farmersdelight:bone_broth",
+    "nomansdelight:cooked_weeds",
+]
+nutrition = 5
+saturationModifier = 0.6
+
+[[rules]]
+items = [
+    "farmersdelight:bacon_sandwich",
+    "farmersdelight:baked_cod_stew",
+]
+nutrition = 5
+saturationModifier = 0.62
+
+[[rules]]
+items = [
+    "farmersdelight:roasted_mutton_chops",
+]
+nutrition = 5
+saturationModifier = 0.63
+
+[[rules]]
+items = [
+    "nomansdelight:pesto_pizza_slice",
+    "nomansdelight:venison_roulade",
+]
+nutrition = 5
+saturationModifier = 0.66
+
+[[rules]]
+items = [
+    "farmersdelight:mutton_wrap",
+    "nomansdelight:horse_wrap",
+]
+nutrition = 5
+saturationModifier = 0.67
+
+[[rules]]
+items = [
+    "farmersdelight:egg_sandwich",
+    "farmersdelight:squid_ink_pasta",
+]
+nutrition = 5
+saturationModifier = 0.68
+
+[[rules]]
+items = [
+    "farmersdelight:noodle_soup",
+]
+nutrition = 5
+saturationModifier = 0.7
+
+[[rules]]
+items = [
+    "brewinandchewin:apple_jelly",
+    "brewinandchewin:glow_berry_marmalade",
+    "farmersdelight:shepherds_pie",
+]
+nutrition = 5
+saturationModifier = 0.71
+
+[[rules]]
+items = [
+    "farmersdelight:kelp_roll",
+    "farmersdelight:roast_chicken",
+]
+nutrition = 5
+saturationModifier = 0.73
+
+[[rules]]
+items = [
+    "farmersdelight:glow_berry_custard",
+]
+nutrition = 5
+saturationModifier = 0.75
+
+[[rules]]
+items = [
+    "farmersdelight:honey_glazed_ham",
+]
+nutrition = 5
+saturationModifier = 0.76
+
+[[rules]]
+items = [
+    "farmersdelight:apple_pie_slice",
+]
+nutrition = 5
+saturationModifier = 0.87
+
+[[rules]]
+items = [
+    "create:chocolate_glazed_berries",
+]
+nutrition = 5
+saturationModifier = 0.9
+
+[[rules]]
+items = [
+    "nomansdelight:smore",
+]
+nutrition = 5
+saturationModifier = 1.0
+
+[[rules]]
+items = [
+    "farmersdelight:gleaming_salad",
+]
+nutrition = 6
+saturationModifier = 0.44
+
+[[rules]]
+items = [
+    "nomansdelight:shroomburger",
+]
+nutrition = 6
+saturationModifier = 0.49
+
+[[rules]]
+items = [
+    "farmersdelight:hamburger",
+]
+nutrition = 6
+saturationModifier = 0.57
+
+[[rules]]
+items = [
+    "brewinandchewin:vegetable_omelet",
+    "nomansland:mashed_potatoes_with_mushrooms",
+]
+nutrition = 6
+saturationModifier = 0.58
+
+[[rules]]
+items = [
+    "minecraft:rabbit_stew",
+]
+nutrition = 6
+saturationModifier = 0.65
+
+[[rules]]
+items = [
+    "farmersdelight:onion_soup",
+]
+nutrition = 6
+saturationModifier = 0.69
+
+[[rules]]
+items = [
+    "brewinandchewin:cheesy_pasta",
+]
+nutrition = 6
+saturationModifier = 0.72
+
+[[rules]]
+items = [
+    "farmersdelight:steak_and_potatoes",
+]
+nutrition = 6
+saturationModifier = 0.77
+
+[[rules]]
+items = [
+    "farmersdelight:fish_stew",
+]
+nutrition = 7
+saturationModifier = 0.36
+
+[[rules]]
+items = [
+    "farmersdelight:pasta_with_meatballs",
+    "farmersdelight:pasta_with_mutton_chop",
+]
+nutrition = 7
+saturationModifier = 0.53
+
+[[rules]]
+items = [
+    "brewinandchewin:scarlet_pierogi",
+]
+nutrition = 7
+saturationModifier = 0.68
+
+[[rules]]
+items = [
+    "brewinandchewin:creamy_onion_soup",
+    "brewinandchewin:ham_and_cheese_sandwich",
+]
+nutrition = 7
+saturationModifier = 0.71
+
+[[rules]]
+items = [
+    "nomansland:seared_venison",
+]
+nutrition = 8
+saturationModifier = 0.58
+
+[[rules]]
+items = [
+    "farmersdelight:bacon_and_eggs",
+]
+nutrition = 8
+saturationModifier = 0.6
+
+[[rules]]
+items = [
+    "nomansland:pasta_with_pesto",
+]
+nutrition = 9
+saturationModifier = 0.64
+
+[[rules]]
+items = [
+    "nomansdelight:frog_sandwich",
+]
+nutrition = 9
+saturationModifier = 0.65
+
+[[rules]]
+items = [
+    "nomansland:salmon_and_pesto_gnocchi",
+]
+nutrition = 9
+saturationModifier = 0.69
+
+[[rules]]
+items = [
+    "brewinandchewin:fiery_fondue",
+]
+nutrition = 9
+saturationModifier = 0.7
+
+[[rules]]
+items = [
+    "brewinandchewin:horror_lasagna",
+]
+nutrition = 10
+saturationModifier = 0.61
+
+[[rules]]
+items = [
+    "nomansdelight:living_soup_bowl",
+]
+nutrition = 3
+saturationModifier = 0.61
+
+[[rules]]
+items = [
+    "nomansland:pancake",
+]
+nutrition = 3
+saturationModifier = 0.9

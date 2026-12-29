@@ -1,7 +1,7 @@
 {
   "type": "modestmagic:infusing",
   "base": {
-    "item": "lizard_core:copper_knife"
+    "item": "lizardcore:copper_knife"
   },
   "ingredients": [
     {

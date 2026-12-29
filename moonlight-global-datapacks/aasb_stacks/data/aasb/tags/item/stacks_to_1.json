@@ -1,0 +1,19 @@
+{
+  "values": [
+    "minecraft:raw_iron_block",
+    "minecraft:raw_copper_block",
+    "minecraft:raw_gold_block",
+    "minecraft:coal_block",
+    "minecraft:diamond_block",
+    "minecraft:emerald_block",
+    "minecraft:lapis_block",
+    {
+      "id": "create:raw_zinc_block",
+      "required": false
+    },
+    {
+      "id": "oreganized:raw_lead_block",
+      "required": false
+    }
+  ]
+}

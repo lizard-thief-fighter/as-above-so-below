@@ -50,7 +50,7 @@ def main():
     pack, build = manifest["pack"], manifest["build"]
     files, problems = resolve(read_index("mods") + read_index("resourcepacks"))
 
-    overrides = {"config/lizard_core/defaultoptions.txt": ROOT / "defaultoptions.txt"}
+    overrides = {"config/lizardcore/defaultoptions.txt": ROOT / "defaultoptions.txt"}
     for folder in manifest["sync"]["folders"]:
         overrides |= tree(folder)
     for mod in build["bundled_mods"]:
