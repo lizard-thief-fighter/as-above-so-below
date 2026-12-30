@@ -7,7 +7,9 @@
             "incubation:fried_egg",
             "modulation:cast_post",
             "modulation:chain_staff",
-            "modulation:zipline_staff"
+            "modulation:zipline_staff",
+            "infernalexp:glowsilk_bow",
+            "infernalexp:blindsight_tongue_whip"
         ],
         "patterns": []
     }

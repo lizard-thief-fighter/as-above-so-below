@@ -21,6 +21,10 @@
       "required": false
     },
     {
+      "id": "lizardcore:cinnabar",
+      "required": false
+    },
+    {
       "id": "nomansland:resin",
       "required": false
     }

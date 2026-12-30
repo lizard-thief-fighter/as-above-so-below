@@ -2,8 +2,11 @@
     {
         "action": "remove",
         "items": [
-            "supplementaries:suspicious_gravel_bricks"
+            "supplementaries:suspicious_gravel_bricks",
+            "supplementaries:sack"
         ],
-        "patterns": []
+        "patterns": [
+            "/suppsquared:sack.*/"
+        ]
     }
 ]

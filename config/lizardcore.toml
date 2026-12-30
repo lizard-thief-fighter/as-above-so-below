@@ -254,6 +254,20 @@
 		# Range: 16 ~ 4096
 		radius = 1024
 
+	[tools.spyglass]
+		#scroll to zoom, back to 10x each time you raise it
+		enabled = true
+		#vanilla is 10
+		# Default: 100.0
+		# Range: 10.0 ~ 1000.0
+		max_zoom = 100.0
+		#0.2 = 20% per notch
+		# Default: 0.2
+		# Range: 0.01 ~ 1.0
+		scroll_step = 0.2
+		smooth_camera = false
+		hide_crosshair = true
+
 [crafting]
 	#flint tools (wooden) from flint
 	#copper tools (stone) from copper + tool handles
@@ -266,7 +280,7 @@
 	#pebble cobblestone, 2x2 kiln (furnace) and crafting table
 	#blast furnace from #lizardcore:blast_bricks
 	#iron/lead smithing table, stone cauldron, copper tree tap
-	#stone ores mine at flint tier, kilns refuse #lizardcore:kiln_refuses
+	#stone ores mine at flint tier, deepslate ones at copper, kilns refuse #lizardcore:kiln_refuses
 	early_game = true
 	#permanent 3x3 crafting in your inventory, kept on death
 	toolbelt = true
@@ -312,6 +326,12 @@
 	sconce_swap = true
 	no_nether_portals = false
 	no_stronghold_portal_room = false
+	#flowing water breaks #lizardcore:washes_away
+	wash_away = true
+	#pipes and hose pulleys drain water like waterSourceConversion is off
+	#hose pulleys still get infinite water from big bodies
+	#needs create
+	finite_create_water = true
 
 	[world.workstation_swap]
 		enabled = true
@@ -337,7 +357,7 @@
 	[interface.renames]
 		enabled = true
 		#"id_token|From|To", for block/item/entity names w/ _id_token in the lang key
-		rules = ["dark_oak|Dark Oak|Yew", "jungle|Jungle|Mahogany", "wooden_pickaxe|Wooden|Flint", "wooden_axe|Wooden|Flint", "wooden_hoe|Wooden|Flint", "wooden_spear|Wooden|Flint", "stone_pickaxe|Stone|Copper", "stone_axe|Stone|Copper", "stone_hoe|Stone|Copper", "stone_shovel|Stone|Copper", "stone_sword|Stone|Copper", "stone_spear|Stone|Copper", "=block.minecraft.furnace|Furnace|Kiln", "=container.furnace|Furnace|Kiln", "=item.minecraft.brick|Brick|Clay Brick", "=block.minecraft.bricks|Bricks|Clay Bricks", "=block.minecraft.brick_slab|Brick|Clay Brick", "=block.minecraft.brick_stairs|Brick|Clay Brick", "=block.minecraft.brick_wall|Brick|Clay Brick", "=block.minecraft.tripwire_hook|Tripwire Hook|Hook", "=block.minecraft.redstone_torch|Redstone Torch|Redstone Node", "=block.minecraft.redstone_wall_torch|Redstone Wall Torch|Redstone Node", "=item.minecraft.chainmail_helmet|Chainmail|Copper", "=item.minecraft.chainmail_chestplate|Chainmail|Copper", "=item.minecraft.chainmail_leggings|Chainmail|Copper", "=item.minecraft.chainmail_boots|Chainmail|Copper", "=block.supplementaries.crank|Crank|Redstone Crank", "=block.create.hand_crank|Hand Crank|Mechanical Crank", "enderman|Enderman|Ender", "frienderman|Frienderman|Friender", "stone!end_stone!c_stones|Stone|Shale", "cobblestone|Cobblestone|Cobbleshale", "cobbled_deepslate|Cobbled Deepslate|Cobbleslate", "deepslate|Deepslate|Slate"]
+		rules = ["dark_oak|Dark Oak|Yew", "jungle|Jungle|Mahogany", "wooden_pickaxe|Wooden|Flint", "wooden_axe|Wooden|Flint", "wooden_hoe|Wooden|Flint", "wooden_spear|Wooden|Flint", "stone_pickaxe|Stone|Copper", "stone_axe|Stone|Copper", "stone_hoe|Stone|Copper", "stone_shovel|Stone|Copper", "stone_sword|Stone|Copper", "stone_spear|Stone|Copper", "=block.minecraft.furnace|Furnace|Kiln", "=container.furnace|Furnace|Kiln", "=item.minecraft.brick|Brick|Clay Brick", "=block.minecraft.bricks|Bricks|Clay Bricks", "=block.minecraft.brick_slab|Brick|Clay Brick", "=block.minecraft.brick_stairs|Brick|Clay Brick", "=block.minecraft.brick_wall|Brick|Clay Brick", "=block.minecraft.tripwire_hook|Tripwire Hook|Hook", "=block.minecraft.redstone_torch|Redstone Torch|Redstone Node", "=block.minecraft.redstone_wall_torch|Redstone Wall Torch|Redstone Node", "=item.minecraft.chainmail_helmet|Chainmail|Copper", "=item.minecraft.chainmail_chestplate|Chainmail|Copper", "=item.minecraft.chainmail_leggings|Chainmail|Copper", "=item.minecraft.chainmail_boots|Chainmail|Copper", "=block.supplementaries.crank|Crank|Redstone Crank", "=block.create.hand_crank|Hand Crank|Mechanical Crank", "enderman|Enderman|Ender", "frienderman|Frienderman|Friender", "stone!end_stone!c_stones|Stone|Shale", "cobblestone|Cobblestone|Cobbleshale", "cobbled_deepslate|Cobbled Deepslate|Cobbleslate", "deepslate|Deepslate|Slate", "redstone_ore|Redstone Ore|Cinnabar Ore", "ores_redstone|Redstone Ore|Cinnabar Ore", "glowstone|Glowstone Dust|Glowdust", "glowstone|Glowstone|Glowdust"]
 
 [performance]
 	#parallel /locate, structure locating and map biome previews

@@ -17,7 +17,7 @@
 		"holdingRangedWeapon": "Always",
 		"holdingThrowable": "Always",
 		"holdingShield": false,
-		"holdingBlock": "IfInteractable",
+		"holdingBlock": "Always",
 		"holdingBlockInOffhand": false,
 		"holdingUsableItem": "Disabled",
 		"forceHoldingSpyglass": false
@@ -129,7 +129,14 @@
 		"create:handheld_worldshaper",
 		"create:wrench"
 	],
-	"additionalMeleeWeapons": [],
+	"additionalMeleeWeapons": [
+		"minecraft:wooden_spear",
+		"minecraft:stone_spear",
+		"minecraft:netherite_spear",
+		"minecraft:iron_spear",
+		"minecraft:golden_spear",
+		"minecraft:diamond_spear"
+	],
 	"additionalRangedWeapons": [
 		"create:potato_cannon"
 	],

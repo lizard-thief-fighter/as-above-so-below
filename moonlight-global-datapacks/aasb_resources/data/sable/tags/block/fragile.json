@@ -1,0 +1,13 @@
+{
+  "values": [
+    "minecraft:lily_pad",
+    {
+      "id": "nomansland:water_mosaic",
+      "required": false
+    },
+    {
+      "id": "nomansland:duckweed",
+      "required": false
+    }
+  ]
+}

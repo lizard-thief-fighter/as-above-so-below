@@ -17,7 +17,11 @@
             "minecraft:fletching_table",
             "minecraft:lapis_lazuli",
             "minecraft:lapis_ore",
-            "minecraft:deepslate_lapis_ore"
+            "minecraft:deepslate_lapis_ore",
+            "minecraft:wither_skeleton_skull",
+            "minecraft:trial_key",
+            "minecraft:ominous_trial_key",
+            "minecraft:ominous_bottle"
         ],
         "patterns": [
             "minecraft:.*concrete(?:_powder)?"

@@ -18,7 +18,7 @@
 	physics_staff_rotate_sensitivity = 0.3499999940395355
 	#.
 	#If ponders that have new additions should display the "(New!)" text
-	show_new_ponders = true
+	show_new_ponders = false
 
 #.
 #Settings of Simulated Blocks

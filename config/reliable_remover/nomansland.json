@@ -14,13 +14,13 @@
             "nomansland:pancake",
             "nomansland:sconce_soul_torch",
             "nomansland:sconce_torch",
-            "nomansland:straw_bed",
             "nomansland:spike_trap",
             "nomansland:spruce_bookshelf",
             "nomansland:warped_bookshelf"
         ],
         "patterns": [
-            "/nomansland:.*ancient_pot.*/"
+            "/nomansland:.*ancient_pot.*/",
+            "/nomansland:trimmed_.*_planks/"
         ]
     }
 ]

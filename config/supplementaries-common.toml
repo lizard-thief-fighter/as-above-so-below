@@ -8,7 +8,7 @@
 		#Also reminder that you can disable any item from any mod with a recipe (datapack) + JEI hide
 		enabled = true
 		#Allows ropes to be supported & attached to solid block sides
-		block_side_attachment = true
+		block_side_attachment = false
 		#Makes sliding down ropes as fast as free falling, still negating fall damage
 		slide_on_fall = true
 		#Enables horizontal placement of ropes. Disabling will make ropes always non solid
@@ -66,7 +66,7 @@
 		simple_safes = false
 
 	[functional.sack]
-		enabled = true
+		enabled = false
 		#Penalize the player with slowness effect when carrying too many sacks
 		sack_penalty = false
 		#Maximum number of sacks after which the overencumbered effect will be applied. Each multiple of this number will increase the effect strength by one

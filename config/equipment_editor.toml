@@ -258,6 +258,7 @@ items = [
     "minecraft:netherite_sword",
 ]
 attackSpeed = 1.6
+attributes = {"minecraft:player.sweeping_damage_ratio" = 0.5}
 
 [[rules]]
 items = [
