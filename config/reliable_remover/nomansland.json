@@ -19,7 +19,6 @@
             "nomansland:warped_bookshelf"
         ],
         "patterns": [
-            "/nomansland:.*ancient_pot.*/",
             "/nomansland:trimmed_.*_planks/"
         ]
     }

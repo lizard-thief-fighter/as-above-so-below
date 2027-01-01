@@ -17,11 +17,15 @@
     "minecraft:charcoal",
     "minecraft:coal",
     {
+      "id": "create:blaze_cake",
+      "required": false
+    },
+    {
       "id": "infernalexp:glowcoke",
       "required": false
     },
     {
-      "id": "lizardcore:cinnabar",
+      "id": "vulgate:cinnabar",
       "required": false
     },
     {

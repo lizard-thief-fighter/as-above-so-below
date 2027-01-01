@@ -30,7 +30,10 @@
     "net.createmod.catnip.config.ui.SubMenuConfigScreen": true,
     "net.createmod.catnip.gui.ConfirmationScreen": true,
     "me.juancarloscp52.spyglass_improvements.client.SpyglassConfigurationScreen": true,
-    "com.teamabnormals.clayworks.client.gui.screens.inventory.PotteryScreen": true
+    "com.teamabnormals.clayworks.client.gui.screens.inventory.PotteryScreen": true,
+    "dan200.computercraft.client.gui.ComputerScreen": true,
+    "dan200.computercraft.client.gui.PrintoutScreen": true,
+    "com.simibubi.create.content.equipment.zapper.terrainzapper.WorldshaperScreen": true
   },
   "hideBackground": {
     "dev.emi.emi.screen.RecipeScreen": true,
@@ -40,6 +43,9 @@
     "com.teamabnormals.woodworks.client.gui.screens.inventory.SawmillScreen": true,
     "io.github.mortuusars.exposure.client.gui.screen.PhotographScreen": true,
     "de.maxhenkel.corpse.gui.CorpseInventoryScreen": true,
-    "com.teamabnormals.clayworks.client.gui.screens.inventory.PotteryScreen": true
+    "com.teamabnormals.clayworks.client.gui.screens.inventory.PotteryScreen": true,
+    "dan200.computercraft.client.gui.ComputerScreen": true,
+    "dan200.computercraft.client.gui.PrintoutScreen": true,
+    "com.simibubi.create.content.equipment.zapper.terrainzapper.WorldshaperScreen": true
   }
 }

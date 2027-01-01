@@ -1,0 +1,32 @@
+{
+  "replace": true,
+  "values": {
+    "minecraft:charcoal": {
+      "burn_time": 1800
+    },
+    "minecraft:coal": {
+      "burn_time": 5400
+    },
+    "infernalexp:glowcoke": {
+      "burn_time": 5400
+    },
+    "minecraft:blaze_rod": {
+      "burn_time": 10800
+    },
+    "minecraft:stick": {
+      "burn_time": 24
+    },
+    "nomansland:resin": {
+      "burn_time": 1800
+    },
+    "farmersdelight:straw": {
+      "burn_time": 24
+    },
+    "create:blaze_cake": {
+      "burn_time": 19800
+    },
+    "create:creative_blaze_cake": {
+      "burn_time": 2147483647
+    }
+  }
+}

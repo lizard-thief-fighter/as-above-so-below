@@ -121,6 +121,9 @@
 	#removes drops listed in data/lizardcore/loot_modifiers
 	#no gear drops from #lizardcore:no_equipment_drops
 	loot_tables = true
+	#rabbits climb blocks and reach carrots
+	#no mob gets stuck on a path forever
+	rabbit_pathfinding = true
 
 	[mobs.skeleton_rework]
 		#swap to a wooden sword when hit in melee or out of arrows, keep their distance otherwise
@@ -211,9 +214,9 @@
 		#e.g. depths/minecraft/incorrect_for_iron_tool
 		enabled = true
 		#the depths start below this in the overworld
-		# Default: 20
+		# Default: 63
 		# Range: -2048 ~ 2048
-		depths_y = 20
+		depths_y = 63
 		#count as the depths everywhere
 		nether_and_end = false
 
@@ -269,6 +272,9 @@
 		hide_crosshair = true
 
 [crafting]
+	#only what's in neoforge's furnace_fuels data map burns, at the time it says
+	#beats fuels that mods hardcode
+	strict_fuels = true
 	#flint tools (wooden) from flint
 	#copper tools (stone) from copper + tool handles
 	#iron tools on the smithing table
@@ -280,7 +286,7 @@
 	#pebble cobblestone, 2x2 kiln (furnace) and crafting table
 	#blast furnace from #lizardcore:blast_bricks
 	#iron/lead smithing table, stone cauldron, copper tree tap
-	#stone ores mine at flint tier, deepslate ones at copper, kilns refuse #lizardcore:kiln_refuses
+	#stone ores mine at flint tier, deepslate ones at iron (always on), kilns refuse #lizardcore:kiln_refuses
 	early_game = true
 	#permanent 3x3 crafting in your inventory, kept on death
 	toolbelt = true
@@ -291,6 +297,10 @@
 	#iron, copper, gold, lead, zinc, brass, netherite or andesite alloy
 	#needs bits 'n' bobs
 	metal_cogwheels = true
+	#crush wooden items back into planks, based on their cheapest recipe
+	#skips #lizardcore:not_wood_recyclable
+	#needs create
+	wood_recycling = true
 
 [player]
 	#one food per #lizardcore:food_groups/* while digesting
@@ -328,10 +338,6 @@
 	no_stronghold_portal_room = false
 	#flowing water breaks #lizardcore:washes_away
 	wash_away = true
-	#pipes and hose pulleys drain water like waterSourceConversion is off
-	#hose pulleys still get infinite water from big bodies
-	#needs create
-	finite_create_water = true
 
 	[world.workstation_swap]
 		enabled = true
@@ -340,8 +346,6 @@
 		rules = []
 
 [interface]
-	#lizard core's stay
-	no_advancements = false
 	no_recipe_book = true
 	#no template slot art or onboarding tooltips
 	smithing_table_cleanup = true

@@ -3,6 +3,8 @@
         "action": "remove",
         "items": [
             "bits_n_bobs:flywheel_bearing",
+            "bits_n_bobs:industrial_grating_panel",
+            "bits_n_bobs:industrial_truss",
             "create:dough",
             "create:linear_chassis",
             "create:secondary_linear_chassis",
@@ -10,8 +12,29 @@
             "create:experience_nugget",
             "create:experience_block",
             "create:sand_paper",
-            "create:red_sand_paper"
+            "create:red_sand_paper",
+            "createdeco:industrial_iron_window",
+            "createdeco:industrial_iron_window_pane",
+            "createdeco:brass_bars",
+            "createdeco:brass_bars_overlay",
+            "createdeco:andesite_bars",
+            "createdeco:andesite_bars_overlay",
+            "createdeco:copper_bars",
+            "createdeco:copper_bars_overlay",
+            "createdeco:iron_bars_overlay",
+            "createdeco:zinc_bars_overlay",
+            "createdeco:industrial_iron_bars_overlay",
+            "createdeco:industrial_iron_nugget",
+            "createdeco:industrial_iron_ingot"
         ],
-        "patterns": []
+        "patterns": [
+            "createdeco:.*coin",
+            "createdeco:.*coinstack",
+            "createdeco:.*sheet",
+            "createdeco:.*support_wedge",
+            "createdeco:.*lamp",
+            "createdeco:iron.*",
+            "createdeco:.*brick.*"
+        ]
     }
 ]

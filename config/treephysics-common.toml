@@ -8,7 +8,7 @@ despawn_time = 144000
 small_tree_maximum = 5
 #treephysics.config.despawn_behavior.tooltip
 #Allowed Values: NO_DESPAWN, DESPAWN_SMALL, DESPAWN_ALL
-despawn_behavior = "DESPAWN_SMALL"
+despawn_behavior = "DESPAWN_ALL"
 #treephysics.config.drop_items_on_despawn.tooltip
 drop_items_on_despawn = false
 #treephysics.config.rooted_dirt_generation.tooltip

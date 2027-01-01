@@ -19,6 +19,110 @@
     "minecraft:rabbit_stew",
     "minecraft:suspicious_stew",
     {
+      "id": "brewinandchewin:apple_jelly",
+      "required": false
+    },
+    {
+      "id": "brewinandchewin:cheesy_pasta",
+      "required": false
+    },
+    {
+      "id": "brewinandchewin:cocoa_fudge",
+      "required": false
+    },
+    {
+      "id": "brewinandchewin:creamy_onion_soup",
+      "required": false
+    },
+    {
+      "id": "brewinandchewin:fiery_fondue",
+      "required": false
+    },
+    {
+      "id": "brewinandchewin:fiery_fondue_pot",
+      "required": false
+    },
+    {
+      "id": "brewinandchewin:flaxen_cheese_wedge",
+      "required": false
+    },
+    {
+      "id": "brewinandchewin:flaxen_cheese_wheel",
+      "required": false
+    },
+    {
+      "id": "brewinandchewin:glow_berry_marmalade",
+      "required": false
+    },
+    {
+      "id": "brewinandchewin:ham_and_cheese_sandwich",
+      "required": false
+    },
+    {
+      "id": "brewinandchewin:horror_lasagna",
+      "required": false
+    },
+    {
+      "id": "brewinandchewin:jerky",
+      "required": false
+    },
+    {
+      "id": "brewinandchewin:kimchi",
+      "required": false
+    },
+    {
+      "id": "brewinandchewin:kippers",
+      "required": false
+    },
+    {
+      "id": "brewinandchewin:pickled_pickles",
+      "required": false
+    },
+    {
+      "id": "brewinandchewin:pizza",
+      "required": false
+    },
+    {
+      "id": "brewinandchewin:pizza_slice",
+      "required": false
+    },
+    {
+      "id": "brewinandchewin:quiche",
+      "required": false
+    },
+    {
+      "id": "brewinandchewin:quiche_slice",
+      "required": false
+    },
+    {
+      "id": "brewinandchewin:scarlet_cheese_wedge",
+      "required": false
+    },
+    {
+      "id": "brewinandchewin:scarlet_cheese_wheel",
+      "required": false
+    },
+    {
+      "id": "brewinandchewin:scarlet_pierogi",
+      "required": false
+    },
+    {
+      "id": "brewinandchewin:sweet_berry_jam",
+      "required": false
+    },
+    {
+      "id": "brewinandchewin:unripe_flaxen_cheese_wheel",
+      "required": false
+    },
+    {
+      "id": "brewinandchewin:unripe_scarlet_cheese_wheel",
+      "required": false
+    },
+    {
+      "id": "brewinandchewin:vegetable_omelet",
+      "required": false
+    },
+    {
       "id": "create:bar_of_chocolate",
       "required": false
     },
@@ -147,6 +251,10 @@
       "required": false
     },
     {
+      "id": "farmersdelight:gleaming_salad_block",
+      "required": false
+    },
+    {
       "id": "farmersdelight:glow_berry_custard",
       "required": false
     },
@@ -164,6 +272,10 @@
     },
     {
       "id": "farmersdelight:honey_glazed_ham",
+      "required": false
+    },
+    {
+      "id": "farmersdelight:honey_glazed_ham_block",
       "required": false
     },
     {
@@ -223,7 +335,15 @@
       "required": false
     },
     {
+      "id": "farmersdelight:rice_roll_medley_block",
+      "required": false
+    },
+    {
       "id": "farmersdelight:roast_chicken",
+      "required": false
+    },
+    {
+      "id": "farmersdelight:roast_chicken_block",
       "required": false
     },
     {
@@ -236,6 +356,10 @@
     },
     {
       "id": "farmersdelight:shepherds_pie",
+      "required": false
+    },
+    {
+      "id": "farmersdelight:shepherds_pie_block",
       "required": false
     },
     {
@@ -256,6 +380,10 @@
     },
     {
       "id": "farmersdelight:stuffed_pumpkin",
+      "required": false
+    },
+    {
+      "id": "farmersdelight:stuffed_pumpkin_block",
       "required": false
     },
     {
@@ -327,6 +455,10 @@
       "required": false
     },
     {
+      "id": "nomansdelight:living_soup",
+      "required": false
+    },
+    {
       "id": "nomansdelight:living_soup_bowl",
       "required": false
     },
@@ -364,6 +496,10 @@
     },
     {
       "id": "nomansdelight:venison_roulade",
+      "required": false
+    },
+    {
+      "id": "nomansdelight:venison_roulade_block",
       "required": false
     },
     {
@@ -431,6 +567,10 @@
       "required": false
     },
     {
+      "id": "nomansland:pot_of_witch_stew",
+      "required": false
+    },
+    {
       "id": "nomansland:salmon_and_pesto_gnocchi",
       "required": false
     },
@@ -460,6 +600,10 @@
     },
     {
       "id": "supplementaries:candy",
+      "required": false
+    },
+    {
+      "id": "supplementaries:pancake",
       "required": false
     }
   ]

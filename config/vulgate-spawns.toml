@@ -1,4 +1,2 @@
-#Stone golems spawn in place of zombies, husks, drowned and bogged in the Overworld. Needs Warpstone.
-replaceZombies = true
-#Spiders and cave spiders spawn in abandoned villages in place of zombies, husks and golems.
+#Spiders and cave spiders spawn in abandoned villages in place of zombies and husks.
 abandonedVillageSpiders = true
