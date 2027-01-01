@@ -2,10 +2,10 @@
   "biomes": {
     "temperature_multiplier": 1.0,
     "temperature_offset": 0.0,
-    "temperature_scale": 0.20000000298023224,
+    "temperature_scale": 0.12000000476837158,
     "vegetation_multiplier": 1.0,
     "vegetation_offset": 0.0,
-    "vegetation_scale": 0.09999999403953552
+    "vegetation_scale": 0.019999995827674866
   },
   "caves": {
     // Whether old caves/ravines should generate. Game restart required!
@@ -76,16 +76,16 @@
     "enabled": true,
     "noise_multiplier": 1.2999999523162842,
     "noise_offset": 0.0,
-    "noise_scale": 0.11
+    "noise_scale": 0.10000000149011612
   },
   "minor_version": 1,
   "oceans": {
     // 0 is at sea level, -0.5 is 64 blocks below sea level.
-    "deep_ocean_depth": -0.45,
+    "deep_ocean_depth": -0.44999998807907104,
     // Offsets (vanilla) ocean monuments to adjust for deeper oceans.
     "monument_offset": -30,
     // 0 is at sea level, -0.5 is 64 blocks below sea level.
-    "ocean_depth": -0.22,
+    "ocean_depth": -0.25,
     // Removes the surface ice from Frozen Oceans, making them as navigable as Deep Frozen Oceans.
     "remove_frozen_ocean_ice": false
   }

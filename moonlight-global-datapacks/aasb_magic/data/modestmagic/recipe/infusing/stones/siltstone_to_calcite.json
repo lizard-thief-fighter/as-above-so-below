@@ -1,0 +1,19 @@
+{
+  "type": "modestmagic:infusing",
+  "base": {
+    "item": "nomansland:siltstone"
+  },
+  "ingredients": [
+    {
+      "item": "minecraft:amethyst_shard"
+    },
+    {
+      "item": "minecraft:amethyst_shard"
+    }
+  ],
+  "results": [
+    {
+      "id": "minecraft:calcite"
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "type": "modestmagic:infusing",
+  "base": {
+    "item": "minecraft:andesite"
+  },
+  "ingredients": [
+    {
+      "item": "minecraft:amethyst_shard"
+    },
+    {
+      "item": "minecraft:amethyst_shard"
+    }
+  ],
+  "results": [
+    {
+      "id": "create:scoria"
+    }
+  ]
+}

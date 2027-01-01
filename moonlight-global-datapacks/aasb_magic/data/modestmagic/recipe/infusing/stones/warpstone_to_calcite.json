@@ -1,0 +1,19 @@
+{
+  "type": "modestmagic:infusing",
+  "base": {
+    "item": "minecraft:end_stone"
+  },
+  "ingredients": [
+    {
+      "item": "minecraft:bone"
+    },
+    {
+      "item": "minecraft:bone"
+    }
+  ],
+  "results": [
+    {
+      "id": "minecraft:calcite"
+    }
+  ]
+}

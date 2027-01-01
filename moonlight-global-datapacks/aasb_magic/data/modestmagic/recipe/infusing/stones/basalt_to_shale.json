@@ -1,0 +1,19 @@
+{
+  "type": "modestmagic:infusing",
+  "base": {
+    "item": "minecraft:basalt"
+  },
+  "ingredients": [
+    {
+      "item": "minecraft:amethyst_shard"
+    },
+    {
+      "item": "minecraft:amethyst_shard"
+    }
+  ],
+  "results": [
+    {
+      "id": "minecraft:stone"
+    }
+  ]
+}

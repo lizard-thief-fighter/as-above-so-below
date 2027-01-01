@@ -29,7 +29,8 @@
     "net.createmod.catnip.config.ui.BaseConfigScreen": true,
     "net.createmod.catnip.config.ui.SubMenuConfigScreen": true,
     "net.createmod.catnip.gui.ConfirmationScreen": true,
-    "me.juancarloscp52.spyglass_improvements.client.SpyglassConfigurationScreen": true
+    "me.juancarloscp52.spyglass_improvements.client.SpyglassConfigurationScreen": true,
+    "com.teamabnormals.clayworks.client.gui.screens.inventory.PotteryScreen": true
   },
   "hideBackground": {
     "dev.emi.emi.screen.RecipeScreen": true,
@@ -38,6 +39,7 @@
     "io.github.mortuusars.chalk.client.gui.screens.ChalkBoxScreen": true,
     "com.teamabnormals.woodworks.client.gui.screens.inventory.SawmillScreen": true,
     "io.github.mortuusars.exposure.client.gui.screen.PhotographScreen": true,
-    "de.maxhenkel.corpse.gui.CorpseInventoryScreen": true
+    "de.maxhenkel.corpse.gui.CorpseInventoryScreen": true,
+    "com.teamabnormals.clayworks.client.gui.screens.inventory.PotteryScreen": true
   }
 }

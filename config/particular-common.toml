@@ -235,11 +235,11 @@
 			#Chance for a rainbow to appear when rain stops (0 = never, 1 = always)
 			# Default: 1.0
 			# Range: 0.0 ~ 1.0
-			rainbowChance = 1.0
+			rainbowChance = 0.2
 			#Opacity of the rainbow
 			# Default: 0.55
 			# Range: 0.0 ~ 1.0
-			rainbowOpacity = 0.55
+			rainbowOpacity = 0.4
 			#Show rainbows while a shader pack is on. Some shader packs draw their own rainbow or hide this one
 			rainbowsWithShaders = false
 

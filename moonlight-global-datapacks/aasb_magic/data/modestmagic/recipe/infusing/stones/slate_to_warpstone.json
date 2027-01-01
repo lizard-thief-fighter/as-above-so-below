@@ -1,0 +1,19 @@
+{
+  "type": "modestmagic:infusing",
+  "base": {
+    "item": "minecraft:deepslate"
+  },
+  "ingredients": [
+    {
+      "item": "minecraft:amethyst_shard"
+    },
+    {
+      "item": "minecraft:amethyst_shard"
+    }
+  ],
+  "results": [
+    {
+      "id": "minecraft:end_stone"
+    }
+  ]
+}

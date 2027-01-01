@@ -1,0 +1,14 @@
+[
+    {
+        "action": "remove",
+        "items": [
+            "clayworks:concrete",
+            "clayworks:concrete_powder",
+            "clayworks:kiln"
+        ],
+        "patterns": [
+            "clayworks:(.*_)?glass_(trap)?door",
+            "clayworks:chiseled_(.*_)?terracotta_bricks"
+        ]
+    }
+]

@@ -21,7 +21,9 @@
             "minecraft:wither_skeleton_skull",
             "minecraft:trial_key",
             "minecraft:ominous_trial_key",
-            "minecraft:ominous_bottle"
+            "minecraft:ominous_bottle",
+            "minecraft:map",
+            "minecraft:filled_map"
         ],
         "patterns": [
             "minecraft:.*concrete(?:_powder)?"

@@ -1,76 +1,24 @@
-filename = 'offgrid-neoforge-2.0.0+1.21.1.jar'
+filename = 'offgrid-neoforge-2.0.1+1.21.1.jar'
 name = 'Offgrid'
-side = 'both'
+side = ''
 x-prismlauncher-loaders = [ 'neoforge' ]
 x-prismlauncher-lock-update = false
 x-prismlauncher-mc-versions = [ '1.21', '1.21.1' ]
 x-prismlauncher-release-type = 'Release'
-x-prismlauncher-version-number = '2.0.0+1.21.1-neoforge'
+x-prismlauncher-version-number = '2.0.1+1.21.1-neoforge'
 
 [download]
-hash = 'e98f96b1d13bbba528f4a4d86a2f1e0ee6043ef8d683f61b7d2f3446eba23e5d472673bca2d6f64ff17f80a6a0cd08a401ff54d71810b4f7573fba60e097b2ba'
+hash = '4ec94def0ecdcc3b8820edff0fae3917f7484b3a67838bf4019086540544d6cc7823de8e925dd48180a547e9ba74d70a202b92b4d8ab106d2293adc05433a695'
 hash-format = 'sha512'
 mode = 'url'
-url = 'https://cdn.modrinth.com/data/vvgTqF0n/versions/NGs1VtJL/offgrid-neoforge-2.0.0%2B1.21.1.jar'
+url = 'https://cdn.modrinth.com/data/vvgTqF0n/versions/g9AQpTll/offgrid-neoforge-2.0.1%2B1.21.1.jar'
 
 [update.modrinth]
 mod-id = 'vvgTqF0n'
-version = 'NGs1VtJL'
-
-[[x-prismlauncher-dependencies]]
-addonId = 'nvQzSEkH'
-type = 'OPTIONAL'
-
-[[x-prismlauncher-dependencies]]
-addonId = 'LNytGWDc'
-type = 'OPTIONAL'
-
-[[x-prismlauncher-dependencies]]
-addonId = '3qAYkBMB'
-type = 'OPTIONAL'
-
-[[x-prismlauncher-dependencies]]
-addonId = 'iJNje1E8'
-type = 'OPTIONAL'
+version = 'g9AQpTll'
 
 [[x-prismlauncher-dependencies]]
 addonId = 'Vz96hXMh'
-type = 'OPTIONAL'
-
-[[x-prismlauncher-dependencies]]
-addonId = '5pzBXDS3'
-type = 'OPTIONAL'
-
-[[x-prismlauncher-dependencies]]
-addonId = 'AANobbMI'
-type = 'OPTIONAL'
-
-[[x-prismlauncher-dependencies]]
-addonId = 'Ps1zyz6x'
-type = 'OPTIONAL'
-
-[[x-prismlauncher-dependencies]]
-addonId = 'ewyjbmG4'
-type = 'OPTIONAL'
-
-[[x-prismlauncher-dependencies]]
-addonId = 'FsoeTIV0'
-type = 'OPTIONAL'
-
-[[x-prismlauncher-dependencies]]
-addonId = 'zf4Szzx2'
-type = 'OPTIONAL'
-
-[[x-prismlauncher-dependencies]]
-addonId = 'f5TwOKkb'
-type = 'OPTIONAL'
-
-[[x-prismlauncher-dependencies]]
-addonId = 'T9PomCSv'
-type = 'OPTIONAL'
-
-[[x-prismlauncher-dependencies]]
-addonId = 'EOA6vv83'
 type = 'OPTIONAL'
 
 [[x-prismlauncher-dependencies]]
@@ -78,11 +26,63 @@ addonId = 'KOHu7RCS'
 type = 'OPTIONAL'
 
 [[x-prismlauncher-dependencies]]
+addonId = '5pzBXDS3'
+type = 'OPTIONAL'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'FsoeTIV0'
+type = 'OPTIONAL'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'LNytGWDc'
+type = 'OPTIONAL'
+
+[[x-prismlauncher-dependencies]]
 addonId = 'gvQqBUqZ'
 type = 'OPTIONAL'
 
 [[x-prismlauncher-dependencies]]
+addonId = 'iJNje1E8'
+type = 'OPTIONAL'
+
+[[x-prismlauncher-dependencies]]
+addonId = '3qAYkBMB'
+type = 'OPTIONAL'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'nvQzSEkH'
+type = 'OPTIONAL'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'T9PomCSv'
+type = 'OPTIONAL'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'Ps1zyz6x'
+type = 'OPTIONAL'
+
+[[x-prismlauncher-dependencies]]
 addonId = 'YL57xq9U'
+type = 'OPTIONAL'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'f5TwOKkb'
+type = 'OPTIONAL'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'AANobbMI'
+type = 'OPTIONAL'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'ewyjbmG4'
+type = 'OPTIONAL'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'EOA6vv83'
+type = 'OPTIONAL'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'zf4Szzx2'
 type = 'OPTIONAL'
 
 [[x-prismlauncher-dependencies]]

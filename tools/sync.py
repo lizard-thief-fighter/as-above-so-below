@@ -2,6 +2,7 @@ import fnmatch
 import json
 import pathlib
 import shutil
+import subprocess
 import sys
 import tomllib
 
@@ -24,6 +25,10 @@ def copy_folder(name, skip):
     print(f"{name}: {count} files")
 
 
+def ignored(path):
+    return subprocess.run(["git", "check-ignore", "-q", "--no-index", path], cwd=ROOT).returncode == 0
+
+
 def copy_index(name, bundled):
     target = ROOT / name / ".index"
     if target.exists():
@@ -34,8 +39,9 @@ def copy_index(name, bundled):
     for entry in sorted((GAME / name / ".index").glob("*.pw.toml")):
         filename = tomllib.loads(entry.read_text())["filename"]
         if filename in files:
-            shutil.copyfile(entry, target / entry.name)
             known.add(filename)
+            if not ignored(target / entry.name):
+                shutil.copyfile(entry, target / entry.name)
     print(f"{name}: {len(known)} entries")
     return sorted(f for f in files - known if not any(f.startswith(b + "-") for b in bundled))
 

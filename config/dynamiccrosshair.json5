@@ -12,7 +12,7 @@
 		"holdingTool": "Always",
 		"displayCorrectTool": false,
 		"holdingMeleeWeapon": true,
-		"meleeWeaponOnEntity": false,
+		"meleeWeaponOnEntity": true,
 		"meleeWeaponOnBreakableBlock": false,
 		"holdingRangedWeapon": "Always",
 		"holdingThrowable": "Always",
